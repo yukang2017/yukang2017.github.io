@@ -622,7 +622,8 @@ Weian Mao, Xi Lin, Wei Huang, Yuxin Xie, Tianfu Fu, Bohan Zhuang, Song Han, **Yu
 <h2 id="invited-talks-and-reports" class="yc-nv-section-title">💬 Invited Talks and Reports</h2>
 
 <ul class="yc-nv-timeline-list">
-    <li><span class="yc-nv-date">2026.07</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://selva-workshop.github.io">ACL 2026 SELVA Workshop</a></strong>.</li>
+  <li><span class="yc-nv-date">2026.07</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://icml2026-f2s-workshop.github.io">ICML 2026 F2S Workshop</a></strong>.</li>
+  <li><span class="yc-nv-date">2026.07</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://selva-workshop.github.io">ACL 2026 SELVA Workshop</a></strong>.</li>
   <li><span class="yc-nv-date">2026.05</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/WeianMao/triattention">TriAttention</a></strong> was reported by <strong>新智元</strong> (see <strong><a href="https://mp.weixin.qq.com/s/iUQyNUnphYiJAacVKwViAg">link</a></strong>).</li>
   <li><span class="yc-nv-date">2025.10</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://higen-2025.github.io">ICCV 2025 HiGen Workshop</a></strong>.</li>
   <li><span class="yc-nv-date">2025.10</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/NVlabs/LongLive">LongLive</a></strong> was reported by <strong>新智元</strong> (see <strong><a href="https://mp.weixin.qq.com/s/318DMk2thfpoSFT1oOzBXg">link</a></strong>).</li>
