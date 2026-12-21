@@ -1,736 +1,233 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
-author_profile: true
+excerpt: "Yukang Chen is a Senior Research Scientist at NVIDIA Research, where he leads the LongAI team: long-video generation, long reasoning, long-context models and world-action models through algorithm-system co-design."
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-<style>
-html { scroll-behavior: smooth; }
-.yc-nv-hero {
-  border-top: 4px solid #76B900;
-  border-radius: 14px;
-  border: 1px solid #e4eadf;
-  background: linear-gradient(180deg, #fbfdf8 0%, #ffffff 78%);
-  padding: 22px 24px 20px 24px;
-  margin: 8px 0 18px 0;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.045);
-}
-.yc-nv-badge {
-  display: inline-block;
-  padding: 3px 8px;
-  margin-bottom: 10px;
-  border-radius: 4px;
-  background: #76B900;
-  color: #ffffff;
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-.yc-nv-name {
-  margin: 0 0 4px 0;
-  font-size: 2.05rem;
-  line-height: 1.08;
-  color: #111111;
-}
-.yc-nv-cn { font-weight: 500; color: #333333; }
-.yc-nv-subtitle {
-  margin: 0 0 12px 0;
-  font-size: 1.05rem;
-  color: #4f4f4f;
-  font-weight: 600;
-}
-.yc-nv-links a { font-weight: 600; }
-.yc-nv-section-title {
-  scroll-margin-top: 92px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 20px 0 8px 0;
-  color: #2f5000;
-  font-size: 1.25rem;
-  font-weight: 800;
-}
-.yc-nv-section-title:before {
-  content: "";
-  width: 5px;
-  height: 22px;
-  border-radius: 3px;
-  background: #76B900;
-}
-.yc-nv-lead {
-  font-size: 0.98rem;
-  line-height: 1.55;
-  margin-bottom: 8px;
-}
-.yc-nv-list {
-  margin-top: 6px;
-  margin-bottom: 10px;
-}
-.yc-nv-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(240px, 1fr));
-  gap: 12px;
-  margin: 12px 0 18px 0;
-}
-.yc-nv-card {
-  border: 1px solid #e5e8e0;
-  border-radius: 12px;
-  background: #ffffff;
-  padding: 13px 14px 12px 14px;
-  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.032);
-}
-.yc-nv-card h3 {
-  margin: 0 0 6px 0;
-  font-size: 1.00rem;
-  line-height: 1.28;
-  color: #111111;
-}
-.yc-nv-card p {
-  margin: 0;
-  font-size: 0.91rem;
-  line-height: 1.45;
-  color: #4c4c4c;
-}
-.yc-nv-tag {
-  display: inline-block;
-  margin-bottom: 7px;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: #edf6e3;
-  color: #2f5000;
-  font-size: 0.72rem;
-  font-weight: 700;
-}
-
-.yc-nv-blog-card {
-  margin: 10px 0 18px 0;
-  border-left: 4px solid #76B900;
-}
-.yc-nv-blog-card h3 {
-  margin-bottom: 4px;
-}
-.yc-nv-blog-meta {
-  color: #5f5f5f;
-  font-size: 0.88rem;
-  line-height: 1.45;
-}
-.yc-nv-background {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(220px, 1fr));
-  gap: 10px;
-  margin: 12px 0 14px 0;
-}
-.yc-nv-mini {
-  border-left: 3px solid #76B900;
-  padding: 8px 12px;
-  background: #fafbf8;
-  border-radius: 8px;
-}
-.yc-nv-mini strong {
-  display: block;
-  color: #111111;
-}
-.yc-nv-mini span {
-  color: #666666;
-  font-size: 0.88rem;
-}
-.yc-longai-img {
-  border-radius: 12px;
-  border: 1px solid #e5e8e0;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
-}
-
-.yc-nv-section-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 24px 0 10px 0;
-  padding-bottom: 6px;
-  border-bottom: 1px solid #e2e8db;
-}
-.yc-nv-section-head .yc-nv-section-title {
-  margin: 0;
-}
-.yc-nv-section-link {
-  font-size: 0.82rem;
-  font-weight: 700;
-  white-space: nowrap;
-}
-.yc-nv-timeline-list {
-  list-style: none;
-  position: relative;
-  margin: 10px 0 22px 0;
-  padding-left: 18px;
-  border-left: 2px solid #76B900;
-}
-.yc-nv-timeline-list li {
-  position: relative;
-  margin: 0 0 9px 0;
-  padding: 10px 13px 10px 14px;
-  border: 1px solid #e5e8e0;
-  border-radius: 11px;
-  background: linear-gradient(180deg, #ffffff 0%, #fbfdf8 100%);
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
-  line-height: 1.42;
-  list-style: none;
-}
-.yc-nv-timeline-list li:before {
-  content: "";
-  position: absolute;
-  left: -24px;
-  top: 15px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #76B900;
-  box-shadow: 0 0 0 3px #edf6e3;
-}
-.yc-nv-date {
-  display: inline-block;
-  min-width: 66px;
-  color: #2f5000;
-  font-weight: 800;
-}
-.yc-nv-news-label {
-  display: inline-block;
-  margin-right: 6px;
-  padding: 1px 6px;
-  border-radius: 999px;
-  background: #edf6e3;
-  color: #2f5000;
-  font-size: 0.72rem;
-  font-weight: 800;
-  vertical-align: middle;
-}
-.yc-nv-publication-stack {
-  margin: 10px 0 22px 0;
-}
-.paper-box {
-  border: 1px solid #e4eadf !important;
-  border-left: 4px solid #76B900 !important;
-  border-radius: 14px !important;
-  background: linear-gradient(180deg, #ffffff 0%, #fbfdf8 100%) !important;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04) !important;
-  padding: 14px !important;
-  margin: 14px 0 18px 0 !important;
-}
-.paper-box-image img {
-  border-radius: 10px;
-  border: 1px solid #e5e8e0;
-}
-.paper-box-text {
-  line-height: 1.45;
-}
-.paper-box-text ul {
-  margin-top: 8px;
-}
-.badge {
-  background: #76B900 !important;
-  color: #ffffff !important;
-  border-radius: 4px !important;
-  font-weight: 800 !important;
-}
-.yc-nv-service-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(180px, 1fr));
-  gap: 12px;
-  margin: 10px 0 22px 0;
-}
-.yc-nv-service-card {
-  border-top: 3px solid #76B900;
-  border-radius: 12px;
-  border: 1px solid #e5e8e0;
-  background: #ffffff;
-  padding: 12px 14px;
-  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.032);
-}
-.yc-nv-service-card strong {
-  display: block;
-  color: #111111;
-  margin-bottom: 4px;
-}
-.yc-nv-service-card span {
-  color: #5f5f5f;
-  font-size: 0.9rem;
-  line-height: 1.4;
-}
-.yc-nv-awards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(220px, 1fr));
-  gap: 10px;
-  margin: 10px 0 6px 0;
-}
-.yc-nv-award {
-  border-left: 3px solid #76B900;
-  border-radius: 9px;
-  background: #fafbf8;
-  border-top: 1px solid #e5e8e0;
-  border-right: 1px solid #e5e8e0;
-  border-bottom: 1px solid #e5e8e0;
-  padding: 9px 12px;
-  line-height: 1.38;
-}
-.yc-nv-award-year {
-  color: #2f5000;
-  font-weight: 800;
-  margin-right: 6px;
-}
-
-
-.yc-gh-star-badge {
-  display: inline-flex;
-  align-items: center;
-  vertical-align: middle;
-  margin-left: 6px;
-  line-height: 1;
-  text-decoration: none !important;
-  border-bottom: 0 !important;
-  color: #24292f !important;
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-.yc-gh-star-badge:hover {
-  background: transparent !important;
-  text-decoration: none !important;
-  border-bottom: 0 !important;
-}
-.yc-gh-star-left,
-.yc-gh-star-count {
-  display: inline-flex;
-  align-items: center;
-  height: 20px;
-  border: 1px solid #d0d7de;
-  box-sizing: border-box;
-}
-.yc-gh-star-left {
-  gap: 4px;
-  padding: 0 7px;
-  border-radius: 6px 0 0 6px;
-  background: linear-gradient(180deg, #fafbfc 0%, #eff3f6 100%);
-}
-.yc-gh-star-count {
-  min-width: 38px;
-  justify-content: center;
-  margin-left: -1px;
-  padding: 0 7px;
-  border-radius: 0 6px 6px 0;
-  background: #ffffff;
-  color: #24292f;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-}
-.yc-gh-star-icon {
-  color: #57606a;
-  font-size: 12px;
-  line-height: 1;
-}
-
-@media (max-width: 760px) {
-  .yc-nv-grid, .yc-nv-background, .yc-nv-service-grid, .yc-nv-awards { grid-template-columns: 1fr; }
-  .yc-nv-hero { padding: 18px 18px; }
-  .yc-nv-name { font-size: 1.7rem; }
-}
-</style>
+<div class="yc-nv-page">
 
 <div class="yc-nv-hero">
-<span class="yc-nv-badge">NVIDIA Research</span>
-
-<h1 class="yc-nv-name">Yukang Chen <span class="yc-nv-cn">陈玉康</span></h1>
-<p class="yc-nv-subtitle">Research Scientist | Long AI Systems</p>
-
-<p class="yc-nv-links">
-<a href="mailto:chenyukang2020@gmail.com">Email</a> ·
-<a href="https://scholar.google.com/citations?user=6p0ygKUAAAAJ">Google Scholar</a> ·
-<a href="https://github.com/yukang2017">GitHub</a> ·
-<a href="https://yukangchen.com">Homepage</a>
-</p>
-
-I am a Research Scientist at NVIDIA Research, working with <a href="https://hanlab.mit.edu/songhan">Prof. Song Han</a>. I received my Ph.D. in Computer Science from CUHK.
-
+  <div class="yc-nv-id">
+    <img class="yc-nv-avatar" src="images/avatar.webp" width="92" height="92" alt="Yukang Chen">
+    <h1 class="yc-nv-name">Yukang Chen <span class="yc-nv-cn" lang="zh-Hans">陈玉康</span></h1>
+  </div>
+  <p class="yc-nv-statement">I lead the LongAI team at NVIDIA Research. We build systems that scale AI to long horizons.</p>
+  <p>I am a Senior Research Scientist at NVIDIA Research and work with <a href="https://hanlab.mit.edu/songhan">Prof. Song Han</a>. Over the past few years, my research has focused on <strong>LongAI</strong> through <strong>algorithm-system co-design</strong>. Now, as we enter the era of agents, we have started to focus on <strong>nanolize</strong>: keeping code nano. We welcome collaborators on both.</p>
+  <p class="yc-nv-links">
+    <a class="yc-nv-btn" href="mailto:chenyukang2020@gmail.com">Email</a>
+    <a class="yc-nv-btn" href="https://scholar.google.com/citations?user=6p0ygKUAAAAJ">Google Scholar</a>
+    <a class="yc-nv-btn" href="https://github.com/yukang2017">GitHub</a>
+    <a class="yc-nv-btn" href="https://twitter.com/yukangchen_">X</a>
+    <a class="yc-nv-btn" href="https://www.linkedin.com/in/yukang-chen-35aaa2151">LinkedIn</a>
+  </p>
 </div>
 
-<h2 id="research-focus" class="yc-nv-section-title">🔬 Research Focus</h2>
+<section id="longai" class="yc-nv-section">
+<h2 class="yc-nv-section-title">LongAI</h2>
 
-<p class="yc-nv-lead">
-My research focuses on <strong>Long AI Systems</strong> through <strong>algorithm-system co-design</strong>: co-designing model algorithms, data/training recipes, distributed training systems, memory-efficient inference, and low-precision deployment to scale AI to long horizons efficiently.
-</p>
+<figure class="yc-nv-figure is-bare">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="yc-lf-grad" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#8E97A6"/></linearGradient><linearGradient id="yc-lf-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0E12"/><stop offset="1" stop-color="#07080A"/></linearGradient><radialGradient id="yc-lf-aura"><stop offset="0" stop-color="#8BE234" stop-opacity=".16"/><stop offset=".55" stop-color="#8BE234" stop-opacity=".05"/><stop offset="1" stop-color="#8BE234" stop-opacity="0"/></radialGradient><filter id="yc-lf-blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter><filter id="yc-lf-soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter><linearGradient id="yc-ic-amber" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="28" y2="29"><stop offset="0" stop-color="#FCD34D"/><stop offset="1" stop-color="#F97316"/></linearGradient><linearGradient id="yc-ic-blue" gradientUnits="userSpaceOnUse" x1="11" y1="11" x2="21" y2="21"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#2563EB"/></linearGradient><linearGradient id="yc-ic-pink" gradientUnits="userSpaceOnUse" x1="5" y1="4" x2="19" y2="19"><stop offset="0" stop-color="#FECDD3"/><stop offset="1" stop-color="#F472B6"/></linearGradient><linearGradient id="yc-ic-violet" gradientUnits="userSpaceOnUse" x1="3" y1="10" x2="23" y2="27"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#7C3AED"/></linearGradient><linearGradient id="yc-ic-teal" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="26" y2="29"><stop offset="0" stop-color="#99F6E4"/><stop offset="1" stop-color="#0D9488"/></linearGradient><linearGradient id="yc-ic-gold" gradientUnits="userSpaceOnUse" x1="19" y1="1" x2="31" y2="13"><stop offset="0" stop-color="#FEF9C3"/><stop offset="1" stop-color="#FACC15"/></linearGradient><linearGradient id="yc-ic-paper" gradientUnits="userSpaceOnUse" x1="4" y1="3" x2="28" y2="29"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE3EC"/></linearGradient><linearGradient id="yc-lf-tile-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20252D"/><stop offset="1" stop-color="#0B0D10"/></linearGradient><g id="yc-lf-mark">
+<circle r="217" fill="url(#yc-lf-aura)"/>
+<g fill="#8BD12C"><circle cx="-46.9" cy="-62.5" r="1.9" opacity="0.61"/><circle cx="-165.7" cy="-36.0" r="1.6" opacity="0.75"/><circle cx="86.8" cy="-64.5" r="0.8" opacity="0.39"/><circle cx="87.7" cy="87.2" r="1.2" opacity="0.67"/><circle cx="50.2" cy="-62.8" r="0.7" opacity="0.73"/><circle cx="88.3" cy="90.6" r="0.9" opacity="0.42"/><circle cx="72.4" cy="62.5" r="2.0" opacity="0.63"/><circle cx="-84.5" cy="93.2" r="0.9" opacity="0.29"/><circle cx="-2.3" cy="70.8" r="1.7" opacity="0.29"/><circle cx="-80.3" cy="107.7" r="1.4" opacity="0.64"/><circle cx="45.1" cy="-133.2" r="1.2" opacity="0.47"/><circle cx="-75.7" cy="-41.6" r="0.7" opacity="0.28"/><circle cx="101.2" cy="-4.2" r="1.0" opacity="0.70"/><circle cx="-103.2" cy="14.6" r="1.8" opacity="0.31"/><circle cx="-35.5" cy="116.0" r="0.8" opacity="0.44"/><circle cx="-20.5" cy="-79.3" r="1.7" opacity="0.30"/><circle cx="-18.8" cy="65.9" r="1.7" opacity="0.42"/><circle cx="-38.5" cy="25.4" r="1.4" opacity="0.47"/><circle cx="72.9" cy="99.3" r="1.6" opacity="0.33"/><circle cx="29.7" cy="-66.9" r="2.1" opacity="0.56"/><circle cx="95.3" cy="-8.5" r="1.3" opacity="0.33"/><circle cx="-133.5" cy="103.2" r="1.9" opacity="0.79"/><circle cx="-135.6" cy="-52.8" r="1.1" opacity="0.51"/><circle cx="134.2" cy="-52.4" r="1.0" opacity="0.77"/><circle cx="-32.8" cy="82.0" r="1.5" opacity="0.53"/><circle cx="117.6" cy="-69.6" r="1.6" opacity="0.67"/><circle cx="-60.0" cy="71.1" r="1.1" opacity="0.79"/><circle cx="-1.5" cy="83.6" r="1.9" opacity="0.51"/><circle cx="53.6" cy="112.7" r="1.4" opacity="0.62"/><circle cx="-43.8" cy="68.4" r="1.9" opacity="0.44"/><circle cx="63.1" cy="-23.7" r="2.0" opacity="0.53"/><circle cx="-40.8" cy="-46.1" r="1.9" opacity="0.41"/><circle cx="106.9" cy="-57.1" r="1.8" opacity="0.57"/><circle cx="-107.2" cy="76.0" r="1.1" opacity="0.80"/><circle cx="52.0" cy="45.2" r="1.0" opacity="0.63"/><circle cx="51.9" cy="-62.1" r="1.9" opacity="0.31"/><circle cx="88.0" cy="-16.0" r="1.2" opacity="0.61"/><circle cx="98.9" cy="-17.7" r="0.7" opacity="0.47"/><circle cx="27.2" cy="62.6" r="1.5" opacity="0.78"/><circle cx="-62.6" cy="-42.9" r="1.2" opacity="0.57"/><circle cx="-91.4" cy="119.5" r="1.6" opacity="0.45"/><circle cx="110.7" cy="-21.4" r="1.0" opacity="0.32"/><circle cx="75.5" cy="-54.4" r="0.9" opacity="0.56"/><circle cx="-34.0" cy="-75.8" r="1.5" opacity="0.49"/><circle cx="52.9" cy="70.5" r="1.2" opacity="0.72"/><circle cx="93.1" cy="38.3" r="1.4" opacity="0.48"/><circle cx="-90.0" cy="143.4" r="0.9" opacity="0.26"/><circle cx="-1.6" cy="-132.6" r="0.9" opacity="0.47"/><circle cx="-109.0" cy="22.4" r="1.8" opacity="0.39"/><circle cx="10.6" cy="68.0" r="1.4" opacity="0.80"/><circle cx="-95.0" cy="-69.0" r="0.9" opacity="0.67"/><circle cx="53.7" cy="82.2" r="1.7" opacity="0.26"/><circle cx="-30.3" cy="68.1" r="0.8" opacity="0.39"/><circle cx="-95.6" cy="-8.2" r="1.0" opacity="0.49"/><circle cx="-89.1" cy="25.1" r="1.6" opacity="0.72"/><circle cx="-86.5" cy="48.5" r="2.0" opacity="0.51"/><circle cx="96.8" cy="-54.3" r="1.5" opacity="0.61"/><circle cx="-116.9" cy="-24.0" r="1.5" opacity="0.52"/><circle cx="-61.0" cy="103.6" r="0.8" opacity="0.65"/><circle cx="20.6" cy="59.7" r="0.7" opacity="0.65"/><circle cx="131.6" cy="-47.8" r="1.9" opacity="0.37"/><circle cx="115.6" cy="-38.7" r="2.0" opacity="0.33"/><circle cx="-33.6" cy="-80.0" r="1.0" opacity="0.56"/><circle cx="-77.1" cy="65.0" r="0.9" opacity="0.47"/><circle cx="-49.5" cy="-65.2" r="1.5" opacity="0.52"/><circle cx="-67.2" cy="119.5" r="1.5" opacity="0.62"/><circle cx="-12.3" cy="70.5" r="1.1" opacity="0.55"/><circle cx="5.3" cy="120.4" r="1.8" opacity="0.72"/><circle cx="-106.4" cy="-4.4" r="1.6" opacity="0.30"/><circle cx="18.2" cy="-118.5" r="1.0" opacity="0.73"/><circle cx="-116.5" cy="-29.3" r="1.5" opacity="0.46"/><circle cx="49.8" cy="30.7" r="1.7" opacity="0.30"/><circle cx="-108.5" cy="-15.2" r="1.2" opacity="0.38"/><circle cx="-84.0" cy="84.8" r="1.2" opacity="0.65"/><circle cx="-47.9" cy="84.4" r="1.9" opacity="0.53"/><circle cx="1.8" cy="-130.2" r="0.8" opacity="0.27"/><circle cx="150.9" cy="-22.2" r="1.4" opacity="0.67"/><circle cx="7.6" cy="-72.5" r="2.0" opacity="0.43"/><circle cx="-71.7" cy="23.6" r="1.2" opacity="0.46"/><circle cx="-80.2" cy="24.9" r="0.9" opacity="0.41"/><circle cx="81.7" cy="17.5" r="1.8" opacity="0.42"/><circle cx="22.1" cy="-99.9" r="2.0" opacity="0.31"/><circle cx="-35.0" cy="63.9" r="0.9" opacity="0.36"/><circle cx="13.5" cy="-111.3" r="2.0" opacity="0.64"/><circle cx="63.5" cy="110.3" r="2.1" opacity="0.51"/><circle cx="73.6" cy="43.1" r="1.6" opacity="0.65"/><circle cx="106.0" cy="122.7" r="1.3" opacity="0.27"/><circle cx="-48.1" cy="-73.7" r="2.0" opacity="0.64"/><circle cx="46.0" cy="106.1" r="0.8" opacity="0.38"/><circle cx="22.6" cy="-104.7" r="1.9" opacity="0.50"/><circle cx="47.4" cy="-72.9" r="1.7" opacity="0.60"/><circle cx="87.9" cy="77.5" r="0.9" opacity="0.55"/><circle cx="102.1" cy="-11.9" r="0.7" opacity="0.55"/><circle cx="-94.9" cy="-23.2" r="0.9" opacity="0.26"/><circle cx="72.4" cy="48.3" r="1.5" opacity="0.33"/><circle cx="-72.0" cy="-10.4" r="1.1" opacity="0.32"/><circle cx="77.0" cy="-77.4" r="2.1" opacity="0.62"/><circle cx="75.8" cy="106.4" r="1.0" opacity="0.41"/><circle cx="-49.8" cy="120.0" r="1.2" opacity="0.67"/><circle cx="24.6" cy="-89.1" r="1.5" opacity="0.49"/><circle cx="28.1" cy="-92.9" r="1.8" opacity="0.46"/><circle cx="110.2" cy="-14.4" r="1.4" opacity="0.43"/><circle cx="4.4" cy="-154.0" r="0.7" opacity="0.28"/><circle cx="70.6" cy="15.9" r="2.0" opacity="0.26"/><circle cx="-103.4" cy="-40.2" r="0.7" opacity="0.57"/><circle cx="102.8" cy="15.2" r="0.9" opacity="0.64"/><circle cx="-132.9" cy="-21.3" r="1.2" opacity="0.50"/><circle cx="61.0" cy="71.0" r="1.8" opacity="0.76"/><circle cx="-91.6" cy="-51.1" r="0.9" opacity="0.72"/><circle cx="41.9" cy="-123.1" r="1.0" opacity="0.64"/><circle cx="-29.7" cy="101.2" r="1.0" opacity="0.56"/><circle cx="-59.8" cy="90.0" r="1.8" opacity="0.70"/><circle cx="20.1" cy="-85.6" r="1.9" opacity="0.52"/><circle cx="-16.0" cy="-117.3" r="1.1" opacity="0.76"/><circle cx="-57.5" cy="96.2" r="0.8" opacity="0.36"/><circle cx="-12.0" cy="-144.5" r="1.8" opacity="0.26"/><circle cx="8.9" cy="-92.6" r="1.5" opacity="0.63"/><circle cx="-118.4" cy="-73.3" r="1.7" opacity="0.62"/><circle cx="-152.8" cy="-26.8" r="0.7" opacity="0.67"/><circle cx="79.4" cy="51.6" r="1.2" opacity="0.57"/><circle cx="-67.8" cy="80.4" r="1.7" opacity="0.29"/><circle cx="134.4" cy="-57.3" r="1.7" opacity="0.71"/><circle cx="-12.3" cy="-91.3" r="2.0" opacity="0.38"/><circle cx="-73.2" cy="-54.6" r="1.2" opacity="0.66"/><circle cx="-35.0" cy="-69.3" r="1.2" opacity="0.31"/><circle cx="-60.1" cy="-55.8" r="0.8" opacity="0.41"/><circle cx="49.1" cy="99.3" r="0.8" opacity="0.48"/><circle cx="136.9" cy="-21.0" r="1.9" opacity="0.73"/><circle cx="-93.7" cy="83.9" r="2.0" opacity="0.42"/><circle cx="85.7" cy="101.3" r="1.3" opacity="0.33"/><circle cx="28.4" cy="85.4" r="1.0" opacity="0.58"/><circle cx="-44.0" cy="109.1" r="1.9" opacity="0.78"/><circle cx="-30.1" cy="84.4" r="2.0" opacity="0.74"/><circle cx="-13.8" cy="-126.2" r="1.0" opacity="0.34"/><circle cx="56.5" cy="-35.6" r="1.5" opacity="0.49"/><circle cx="-59.3" cy="83.7" r="2.0" opacity="0.78"/><circle cx="80.1" cy="-62.9" r="1.2" opacity="0.35"/><circle cx="81.2" cy="-61.8" r="0.7" opacity="0.79"/><circle cx="3.8" cy="79.5" r="1.2" opacity="0.66"/><circle cx="-120.3" cy="-39.7" r="0.9" opacity="0.51"/><circle cx="-57.2" cy="116.4" r="0.9" opacity="0.75"/><circle cx="91.2" cy="-37.3" r="1.9" opacity="0.54"/><circle cx="21.5" cy="-123.4" r="1.7" opacity="0.33"/><circle cx="84.5" cy="-46.8" r="1.9" opacity="0.72"/><circle cx="54.6" cy="52.7" r="0.7" opacity="0.67"/><circle cx="-47.6" cy="108.4" r="2.0" opacity="0.73"/><circle cx="56.2" cy="-19.2" r="1.3" opacity="0.51"/><circle cx="105.8" cy="-60.6" r="1.4" opacity="0.26"/><circle cx="111.3" cy="-33.1" r="1.5" opacity="0.75"/><circle cx="-12.6" cy="-110.1" r="1.8" opacity="0.48"/><circle cx="-111.8" cy="69.2" r="1.8" opacity="0.74"/><circle cx="124.5" cy="3.3" r="0.8" opacity="0.45"/><circle cx="-79.5" cy="91.9" r="1.1" opacity="0.62"/><circle cx="112.8" cy="-53.1" r="1.7" opacity="0.27"/><circle cx="-70.8" cy="36.0" r="1.9" opacity="0.78"/><circle cx="-29.5" cy="-95.4" r="1.2" opacity="0.59"/><circle cx="-2.6" cy="-120.1" r="1.8" opacity="0.46"/><circle cx="31.7" cy="31.9" r="1.7" opacity="0.30"/><circle cx="42.7" cy="-50.6" r="2.0" opacity="0.55"/><circle cx="-129.9" cy="-21.6" r="1.1" opacity="0.55"/><circle cx="-104.0" cy="104.0" r="0.7" opacity="0.67"/><circle cx="-81.8" cy="81.5" r="1.1" opacity="0.69"/><circle cx="60.4" cy="35.4" r="0.7" opacity="0.41"/><circle cx="-53.5" cy="38.9" r="1.5" opacity="0.40"/><circle cx="39.7" cy="-148.9" r="1.1" opacity="0.34"/><circle cx="111.0" cy="-45.6" r="1.6" opacity="0.30"/><circle cx="-133.1" cy="-57.2" r="0.9" opacity="0.44"/><circle cx="-88.4" cy="14.9" r="0.8" opacity="0.66"/><circle cx="98.5" cy="-23.3" r="1.1" opacity="0.40"/><circle cx="84.5" cy="33.9" r="1.6" opacity="0.46"/><circle cx="53.1" cy="69.6" r="2.0" opacity="0.71"/><circle cx="-14.2" cy="-63.0" r="1.5" opacity="0.26"/><circle cx="13.0" cy="-98.8" r="1.6" opacity="0.26"/><circle cx="-84.6" cy="82.4" r="1.6" opacity="0.37"/><circle cx="102.9" cy="-67.9" r="0.8" opacity="0.64"/><circle cx="47.6" cy="72.8" r="0.8" opacity="0.60"/><circle cx="72.7" cy="96.9" r="1.1" opacity="0.25"/><circle cx="-28.7" cy="84.5" r="0.9" opacity="0.37"/><circle cx="43.7" cy="90.2" r="0.9" opacity="0.80"/><circle cx="-92.0" cy="72.0" r="1.0" opacity="0.75"/><circle cx="71.5" cy="8.6" r="2.0" opacity="0.33"/><circle cx="-0.9" cy="90.5" r="1.0" opacity="0.38"/><circle cx="112.9" cy="-43.4" r="1.1" opacity="0.31"/><circle cx="57.5" cy="81.7" r="1.4" opacity="0.64"/><circle cx="148.4" cy="-26.8" r="1.2" opacity="0.31"/><circle cx="8.6" cy="77.7" r="2.1" opacity="0.46"/><circle cx="-60.6" cy="117.8" r="1.2" opacity="0.30"/><circle cx="40.9" cy="-7.7" r="1.3" opacity="0.29"/><circle cx="84.5" cy="-66.1" r="2.0" opacity="0.53"/><circle cx="99.0" cy="-45.4" r="2.0" opacity="0.55"/><circle cx="98.3" cy="-35.8" r="0.8" opacity="0.46"/><circle cx="98.9" cy="19.9" r="0.8" opacity="0.79"/><circle cx="-89.4" cy="-41.1" r="1.3" opacity="0.70"/><circle cx="-24.3" cy="-126.3" r="1.2" opacity="0.60"/><circle cx="81.1" cy="35.2" r="0.9" opacity="0.28"/><circle cx="-115.0" cy="-6.1" r="1.6" opacity="0.39"/><circle cx="85.8" cy="22.9" r="1.8" opacity="0.58"/><circle cx="60.3" cy="5.9" r="1.8" opacity="0.49"/><circle cx="75.2" cy="40.6" r="1.3" opacity="0.59"/><circle cx="70.3" cy="11.2" r="1.9" opacity="0.60"/><circle cx="14.0" cy="-100.0" r="0.7" opacity="0.57"/><circle cx="-140.9" cy="-17.2" r="2.0" opacity="0.41"/><circle cx="-9.2" cy="94.0" r="1.1" opacity="0.45"/><circle cx="127.5" cy="10.6" r="0.7" opacity="0.52"/><circle cx="126.9" cy="-40.2" r="1.3" opacity="0.71"/><circle cx="-93.7" cy="-17.3" r="1.7" opacity="0.59"/><circle cx="6.2" cy="-127.2" r="1.8" opacity="0.67"/><circle cx="-20.3" cy="71.9" r="0.9" opacity="0.36"/><circle cx="81.7" cy="41.2" r="1.6" opacity="0.46"/><circle cx="87.0" cy="76.3" r="1.0" opacity="0.29"/><circle cx="-109.0" cy="-54.7" r="0.8" opacity="0.56"/><circle cx="-86.7" cy="-48.0" r="0.8" opacity="0.39"/><circle cx="8.8" cy="-127.3" r="1.8" opacity="0.31"/><circle cx="-112.6" cy="-46.0" r="1.1" opacity="0.29"/><circle cx="-5.9" cy="-127.7" r="1.7" opacity="0.72"/><circle cx="-44.0" cy="-89.5" r="1.4" opacity="0.78"/><circle cx="-47.2" cy="75.2" r="0.9" opacity="0.47"/><circle cx="11.2" cy="-82.6" r="1.2" opacity="0.34"/><circle cx="119.8" cy="-54.8" r="1.3" opacity="0.50"/><circle cx="-73.6" cy="44.5" r="1.0" opacity="0.63"/><circle cx="42.6" cy="59.0" r="1.8" opacity="0.48"/><circle cx="-57.7" cy="-73.7" r="1.0" opacity="0.43"/><circle cx="26.5" cy="81.7" r="1.8" opacity="0.78"/><circle cx="127.1" cy="-7.6" r="1.2" opacity="0.33"/><circle cx="44.7" cy="99.7" r="2.0" opacity="0.66"/><circle cx="-76.1" cy="-79.2" r="1.7" opacity="0.74"/><circle cx="-74.6" cy="13.1" r="1.5" opacity="0.67"/><circle cx="-115.2" cy="-8.2" r="1.2" opacity="0.78"/><circle cx="-94.7" cy="105.0" r="1.9" opacity="0.38"/><circle cx="47.4" cy="106.7" r="1.4" opacity="0.30"/><circle cx="-18.2" cy="-78.5" r="0.9" opacity="0.44"/><circle cx="10.1" cy="-122.1" r="1.4" opacity="0.30"/><circle cx="30.3" cy="-60.6" r="1.3" opacity="0.33"/><circle cx="-4.1" cy="71.6" r="1.4" opacity="0.73"/><circle cx="109.5" cy="-43.6" r="1.3" opacity="0.34"/><circle cx="-86.9" cy="113.9" r="1.7" opacity="0.50"/><circle cx="113.9" cy="-46.0" r="2.1" opacity="0.64"/><circle cx="35.8" cy="-100.6" r="1.3" opacity="0.74"/><circle cx="-131.0" cy="-50.3" r="1.5" opacity="0.50"/><circle cx="64.6" cy="87.3" r="0.9" opacity="0.49"/><circle cx="-0.2" cy="-100.2" r="1.5" opacity="0.35"/><circle cx="-86.0" cy="31.7" r="1.5" opacity="0.63"/><circle cx="21.3" cy="-124.3" r="1.1" opacity="0.61"/><circle cx="12.2" cy="-83.1" r="1.4" opacity="0.80"/><circle cx="5.0" cy="-145.7" r="1.9" opacity="0.35"/><circle cx="-129.2" cy="-48.3" r="1.3" opacity="0.40"/><circle cx="-63.7" cy="105.5" r="1.9" opacity="0.80"/><circle cx="129.9" cy="-51.5" r="1.2" opacity="0.35"/><circle cx="-87.5" cy="100.5" r="1.0" opacity="0.34"/><circle cx="-10.3" cy="-91.3" r="1.0" opacity="0.36"/><circle cx="-99.2" cy="91.3" r="1.4" opacity="0.75"/><circle cx="-116.6" cy="-30.8" r="0.9" opacity="0.76"/><circle cx="25.2" cy="-120.8" r="1.0" opacity="0.76"/><circle cx="-61.9" cy="121.2" r="0.7" opacity="0.32"/><circle cx="69.0" cy="25.6" r="2.0" opacity="0.60"/><circle cx="10.0" cy="-156.1" r="1.1" opacity="0.34"/><circle cx="48.4" cy="108.3" r="2.0" opacity="0.71"/><circle cx="44.2" cy="99.8" r="1.7" opacity="0.67"/><circle cx="-117.0" cy="-52.7" r="1.4" opacity="0.63"/><circle cx="24.4" cy="-99.1" r="1.0" opacity="0.45"/><circle cx="-9.4" cy="-120.1" r="1.5" opacity="0.43"/><circle cx="-79.2" cy="91.7" r="1.9" opacity="0.57"/><circle cx="-59.9" cy="14.1" r="1.0" opacity="0.25"/><circle cx="76.2" cy="124.5" r="1.6" opacity="0.37"/><circle cx="126.8" cy="-33.2" r="1.5" opacity="0.64"/><circle cx="-7.7" cy="-114.2" r="1.7" opacity="0.29"/><circle cx="102.9" cy="-24.9" r="1.6" opacity="0.60"/><circle cx="-51.2" cy="-101.9" r="1.1" opacity="0.56"/><circle cx="-33.2" cy="-86.9" r="1.9" opacity="0.72"/><circle cx="-4.6" cy="-99.4" r="1.5" opacity="0.36"/><circle cx="116.4" cy="-77.5" r="1.0" opacity="0.55"/><circle cx="81.6" cy="60.1" r="2.0" opacity="0.29"/><circle cx="-17.1" cy="93.5" r="1.5" opacity="0.77"/><circle cx="-77.8" cy="90.4" r="1.4" opacity="0.33"/><circle cx="-87.8" cy="-22.3" r="1.3" opacity="0.58"/><circle cx="69.4" cy="57.1" r="1.7" opacity="0.45"/><circle cx="-12.3" cy="-132.6" r="1.2" opacity="0.70"/><circle cx="82.0" cy="52.5" r="1.1" opacity="0.79"/><circle cx="-100.2" cy="65.2" r="1.8" opacity="0.51"/><circle cx="-140.6" cy="-25.2" r="1.2" opacity="0.64"/><circle cx="131.6" cy="-59.2" r="1.5" opacity="0.68"/><circle cx="125.0" cy="-63.8" r="0.9" opacity="0.31"/><circle cx="50.6" cy="-67.4" r="2.0" opacity="0.77"/><circle cx="16.8" cy="-131.6" r="1.6" opacity="0.60"/><circle cx="-41.6" cy="98.8" r="1.4" opacity="0.61"/><circle cx="-101.7" cy="-68.4" r="0.7" opacity="0.79"/><circle cx="83.5" cy="34.8" r="1.1" opacity="0.70"/><circle cx="91.7" cy="70.1" r="2.0" opacity="0.38"/><circle cx="-79.4" cy="90.0" r="0.9" opacity="0.33"/><circle cx="-20.5" cy="118.4" r="1.8" opacity="0.80"/><circle cx="92.5" cy="-48.4" r="1.4" opacity="0.40"/><circle cx="95.8" cy="-4.3" r="1.1" opacity="0.33"/><circle cx="78.4" cy="50.1" r="2.0" opacity="0.48"/><circle cx="14.2" cy="-146.6" r="1.2" opacity="0.30"/><circle cx="38.2" cy="-44.0" r="2.0" opacity="0.75"/><circle cx="139.6" cy="-26.1" r="1.1" opacity="0.49"/><circle cx="-156.9" cy="-40.3" r="2.1" opacity="0.30"/><circle cx="-62.9" cy="-40.5" r="0.8" opacity="0.38"/><circle cx="-99.6" cy="-56.9" r="1.6" opacity="0.54"/><circle cx="-17.4" cy="78.7" r="1.6" opacity="0.48"/><circle cx="-90.2" cy="13.5" r="1.4" opacity="0.37"/><circle cx="-94.9" cy="-6.4" r="1.9" opacity="0.57"/><circle cx="-19.4" cy="83.7" r="1.4" opacity="0.28"/><circle cx="104.5" cy="-27.1" r="1.5" opacity="0.36"/><circle cx="81.0" cy="69.2" r="1.0" opacity="0.77"/><circle cx="-95.7" cy="-27.3" r="0.9" opacity="0.45"/><circle cx="110.6" cy="-4.9" r="1.2" opacity="0.76"/><circle cx="-3.7" cy="-140.5" r="1.1" opacity="0.61"/><circle cx="39.7" cy="89.9" r="1.2" opacity="0.34"/><circle cx="57.6" cy="68.1" r="1.3" opacity="0.71"/><circle cx="77.9" cy="42.0" r="0.7" opacity="0.73"/><circle cx="126.5" cy="-55.5" r="1.4" opacity="0.74"/><circle cx="85.5" cy="-42.8" r="0.9" opacity="0.27"/><circle cx="-87.2" cy="123.9" r="1.1" opacity="0.68"/><circle cx="-87.1" cy="32.8" r="2.0" opacity="0.67"/><circle cx="-27.3" cy="71.8" r="1.1" opacity="0.42"/><circle cx="-37.5" cy="-110.3" r="0.9" opacity="0.36"/><circle cx="-68.1" cy="40.2" r="1.6" opacity="0.57"/><circle cx="-42.7" cy="-71.0" r="0.7" opacity="0.63"/><circle cx="-53.9" cy="72.6" r="1.9" opacity="0.56"/><circle cx="-68.4" cy="46.5" r="1.4" opacity="0.62"/><circle cx="102.8" cy="1.0" r="1.7" opacity="0.36"/><circle cx="-55.6" cy="70.8" r="1.1" opacity="0.59"/><circle cx="-91.9" cy="14.9" r="2.1" opacity="0.61"/><circle cx="-106.8" cy="-28.2" r="1.8" opacity="0.69"/><circle cx="62.0" cy="-74.3" r="1.6" opacity="0.72"/><circle cx="87.1" cy="-2.4" r="1.2" opacity="0.67"/><circle cx="-6.2" cy="-118.0" r="1.8" opacity="0.60"/><circle cx="70.8" cy="72.7" r="0.9" opacity="0.65"/><circle cx="-37.3" cy="70.7" r="1.0" opacity="0.28"/><circle cx="55.9" cy="-68.1" r="1.6" opacity="0.63"/><circle cx="35.4" cy="94.6" r="1.0" opacity="0.58"/><circle cx="91.2" cy="64.4" r="1.4" opacity="0.31"/><circle cx="73.1" cy="-27.5" r="1.5" opacity="0.52"/><circle cx="83.8" cy="4.7" r="1.7" opacity="0.46"/><circle cx="38.0" cy="-108.1" r="1.3" opacity="0.51"/><circle cx="-79.0" cy="51.8" r="1.8" opacity="0.62"/><circle cx="-87.1" cy="67.0" r="1.7" opacity="0.63"/><circle cx="14.9" cy="-141.9" r="2.0" opacity="0.43"/><circle cx="-78.4" cy="36.4" r="0.9" opacity="0.63"/><circle cx="97.9" cy="-49.3" r="1.9" opacity="0.76"/><circle cx="-79.6" cy="54.3" r="1.2" opacity="0.79"/><circle cx="50.0" cy="-4.3" r="1.1" opacity="0.27"/><circle cx="-80.3" cy="25.6" r="1.6" opacity="0.78"/><circle cx="-1.1" cy="-106.9" r="1.0" opacity="0.71"/><circle cx="-82.1" cy="105.3" r="1.3" opacity="0.29"/><circle cx="-12.8" cy="76.7" r="1.9" opacity="0.28"/><circle cx="27.5" cy="-100.9" r="0.9" opacity="0.73"/><circle cx="24.8" cy="-80.3" r="0.7" opacity="0.38"/><circle cx="-7.2" cy="55.0" r="1.4" opacity="0.40"/><circle cx="-98.0" cy="104.0" r="1.0" opacity="0.36"/><circle cx="92.0" cy="29.3" r="1.6" opacity="0.26"/><circle cx="3.1" cy="77.0" r="0.7" opacity="0.66"/><circle cx="134.3" cy="-39.7" r="1.2" opacity="0.31"/><circle cx="-15.0" cy="105.0" r="1.5" opacity="0.61"/><circle cx="-23.4" cy="85.0" r="1.0" opacity="0.43"/><circle cx="90.2" cy="14.8" r="2.1" opacity="0.69"/><circle cx="132.4" cy="-46.3" r="0.9" opacity="0.66"/><circle cx="0.4" cy="56.1" r="2.0" opacity="0.38"/><circle cx="-118.4" cy="-19.4" r="0.9" opacity="0.71"/><circle cx="-46.1" cy="120.1" r="2.0" opacity="0.27"/><circle cx="-47.9" cy="104.8" r="0.7" opacity="0.51"/><circle cx="-10.6" cy="-157.4" r="1.5" opacity="0.80"/><circle cx="-134.3" cy="-7.2" r="0.8" opacity="0.65"/><circle cx="34.4" cy="-120.0" r="2.1" opacity="0.77"/><circle cx="29.1" cy="-55.3" r="1.2" opacity="0.80"/><circle cx="71.6" cy="39.8" r="0.9" opacity="0.66"/><circle cx="67.3" cy="34.2" r="2.0" opacity="0.56"/><circle cx="-9.0" cy="-154.2" r="1.1" opacity="0.48"/><circle cx="-62.7" cy="86.3" r="1.0" opacity="0.78"/><circle cx="69.2" cy="-60.1" r="1.9" opacity="0.53"/><circle cx="36.1" cy="102.4" r="2.0" opacity="0.58"/><circle cx="37.1" cy="92.5" r="1.6" opacity="0.70"/><circle cx="-16.5" cy="-140.4" r="1.5" opacity="0.56"/><circle cx="121.2" cy="-56.1" r="0.7" opacity="0.52"/><circle cx="95.7" cy="-39.5" r="1.6" opacity="0.55"/><circle cx="90.3" cy="122.2" r="1.2" opacity="0.59"/><circle cx="-111.2" cy="-53.5" r="1.6" opacity="0.35"/><circle cx="95.9" cy="17.3" r="1.6" opacity="0.64"/><circle cx="77.5" cy="-21.0" r="0.9" opacity="0.68"/><circle cx="-28.0" cy="-117.3" r="1.0" opacity="0.64"/><circle cx="-54.3" cy="54.1" r="1.8" opacity="0.26"/><circle cx="-68.6" cy="-20.9" r="1.7" opacity="0.50"/><circle cx="-32.1" cy="108.6" r="2.1" opacity="0.68"/><circle cx="-88.2" cy="-2.7" r="1.3" opacity="0.57"/><circle cx="31.7" cy="82.0" r="0.8" opacity="0.63"/><circle cx="-66.7" cy="69.5" r="1.9" opacity="0.62"/><circle cx="-112.4" cy="-4.7" r="1.4" opacity="0.43"/><circle cx="-44.6" cy="22.2" r="0.7" opacity="0.72"/><circle cx="81.2" cy="76.8" r="0.8" opacity="0.59"/><circle cx="-63.1" cy="102.6" r="1.5" opacity="0.70"/><circle cx="-81.6" cy="-7.9" r="1.0" opacity="0.69"/><circle cx="2.5" cy="-133.3" r="1.4" opacity="0.29"/><circle cx="-78.7" cy="111.1" r="0.9" opacity="0.40"/><circle cx="-30.3" cy="65.5" r="1.2" opacity="0.62"/><circle cx="-90.4" cy="84.0" r="1.9" opacity="0.73"/><circle cx="35.9" cy="-91.9" r="2.1" opacity="0.48"/><circle cx="65.4" cy="60.2" r="1.5" opacity="0.77"/><circle cx="87.5" cy="-27.1" r="1.8" opacity="0.64"/><circle cx="-73.2" cy="-67.7" r="1.6" opacity="0.40"/><circle cx="-18.0" cy="-98.5" r="1.7" opacity="0.66"/><circle cx="-122.3" cy="-19.7" r="1.2" opacity="0.78"/><circle cx="36.6" cy="-137.1" r="0.8" opacity="0.26"/><circle cx="-25.4" cy="-66.7" r="1.7" opacity="0.50"/><circle cx="30.3" cy="104.9" r="0.8" opacity="0.77"/><circle cx="38.6" cy="-38.7" r="1.2" opacity="0.26"/><circle cx="76.5" cy="27.0" r="0.9" opacity="0.66"/><circle cx="-124.4" cy="-32.2" r="1.1" opacity="0.49"/><circle cx="154.4" cy="-45.6" r="2.1" opacity="0.38"/><circle cx="75.9" cy="78.0" r="1.6" opacity="0.58"/><circle cx="-59.6" cy="-98.9" r="0.9" opacity="0.37"/><circle cx="7.0" cy="-106.1" r="1.9" opacity="0.70"/><circle cx="41.1" cy="105.4" r="2.0" opacity="0.54"/><circle cx="46.7" cy="-51.0" r="1.1" opacity="0.69"/><circle cx="14.4" cy="-100.9" r="2.0" opacity="0.74"/><circle cx="29.6" cy="-91.6" r="1.4" opacity="0.40"/><circle cx="72.3" cy="27.1" r="1.2" opacity="0.35"/><circle cx="-62.4" cy="40.6" r="1.7" opacity="0.45"/><circle cx="-36.0" cy="-86.0" r="1.6" opacity="0.75"/><circle cx="-69.9" cy="-52.6" r="1.3" opacity="0.29"/><circle cx="37.5" cy="-71.0" r="1.0" opacity="0.75"/><circle cx="79.9" cy="5.4" r="2.1" opacity="0.77"/><circle cx="102.3" cy="-25.1" r="0.7" opacity="0.40"/><circle cx="31.9" cy="88.7" r="2.0" opacity="0.78"/><circle cx="-25.4" cy="78.2" r="1.5" opacity="0.44"/><circle cx="-127.3" cy="-33.6" r="1.0" opacity="0.53"/><circle cx="-56.2" cy="104.5" r="1.7" opacity="0.45"/><circle cx="59.3" cy="107.7" r="1.4" opacity="0.28"/><circle cx="-60.8" cy="-51.4" r="1.9" opacity="0.65"/><circle cx="-88.9" cy="72.2" r="1.5" opacity="0.70"/><circle cx="-21.8" cy="84.5" r="1.9" opacity="0.53"/><circle cx="35.0" cy="103.2" r="2.1" opacity="0.63"/><circle cx="-114.7" cy="-28.8" r="1.8" opacity="0.69"/><circle cx="87.5" cy="115.9" r="1.1" opacity="0.75"/><circle cx="-32.5" cy="-88.5" r="1.7" opacity="0.53"/><circle cx="-79.7" cy="24.7" r="1.4" opacity="0.56"/><circle cx="47.2" cy="92.0" r="1.4" opacity="0.52"/><circle cx="-1.9" cy="-115.5" r="2.1" opacity="0.47"/><circle cx="125.4" cy="-48.5" r="0.9" opacity="0.33"/><circle cx="71.9" cy="35.2" r="1.3" opacity="0.63"/><circle cx="-50.1" cy="93.3" r="1.5" opacity="0.54"/><circle cx="-92.3" cy="-74.5" r="1.3" opacity="0.48"/><circle cx="33.9" cy="-98.1" r="2.0" opacity="0.29"/><circle cx="-69.1" cy="122.2" r="1.6" opacity="0.37"/><circle cx="-100.5" cy="-53.0" r="1.9" opacity="0.51"/><circle cx="16.9" cy="-74.9" r="1.3" opacity="0.38"/><circle cx="63.1" cy="-55.8" r="0.8" opacity="0.49"/><circle cx="-51.4" cy="87.7" r="1.1" opacity="0.35"/><circle cx="55.8" cy="39.9" r="1.3" opacity="0.35"/><circle cx="-65.3" cy="80.3" r="1.7" opacity="0.29"/><circle cx="-78.1" cy="48.1" r="1.2" opacity="0.29"/><circle cx="-119.4" cy="-14.2" r="1.1" opacity="0.63"/><circle cx="-48.8" cy="-103.9" r="0.9" opacity="0.57"/><circle cx="-24.8" cy="-80.5" r="0.7" opacity="0.65"/><circle cx="-40.6" cy="16.2" r="1.7" opacity="0.31"/><circle cx="-20.7" cy="-78.9" r="1.2" opacity="0.50"/><circle cx="-111.6" cy="-49.4" r="1.5" opacity="0.41"/><circle cx="-92.8" cy="-54.3" r="0.9" opacity="0.51"/><circle cx="-16.9" cy="92.5" r="1.8" opacity="0.67"/><circle cx="-90.3" cy="-63.2" r="1.4" opacity="0.34"/><circle cx="-1.3" cy="-89.5" r="1.1" opacity="0.29"/><circle cx="45.2" cy="-76.3" r="1.9" opacity="0.53"/><circle cx="-76.5" cy="119.6" r="1.0" opacity="0.31"/><circle cx="-6.1" cy="-134.4" r="1.2" opacity="0.45"/><circle cx="18.8" cy="-108.3" r="1.2" opacity="0.78"/><circle cx="77.9" cy="32.6" r="1.0" opacity="0.36"/><circle cx="32.6" cy="-47.7" r="1.7" opacity="0.56"/><circle cx="16.0" cy="-140.3" r="1.4" opacity="0.33"/><circle cx="117.1" cy="-19.2" r="1.8" opacity="0.73"/><circle cx="77.5" cy="85.0" r="1.3" opacity="0.34"/><circle cx="-116.6" cy="-45.9" r="1.9" opacity="0.65"/><circle cx="102.1" cy="17.5" r="1.0" opacity="0.41"/><circle cx="55.9" cy="-40.7" r="1.5" opacity="0.47"/><circle cx="16.7" cy="-100.3" r="1.9" opacity="0.66"/><circle cx="-84.8" cy="79.2" r="0.8" opacity="0.63"/><circle cx="-71.0" cy="-65.7" r="1.5" opacity="0.34"/><circle cx="-65.5" cy="-26.0" r="1.1" opacity="0.80"/><circle cx="-131.8" cy="-39.9" r="1.1" opacity="0.40"/><circle cx="-30.1" cy="-97.6" r="1.0" opacity="0.45"/><circle cx="82.8" cy="14.2" r="0.7" opacity="0.63"/><circle cx="-72.9" cy="118.0" r="2.0" opacity="0.39"/><circle cx="-37.0" cy="-84.1" r="1.9" opacity="0.69"/><circle cx="84.4" cy="-55.4" r="2.0" opacity="0.62"/><circle cx="-122.4" cy="-21.4" r="1.0" opacity="0.35"/><circle cx="83.5" cy="120.7" r="1.4" opacity="0.42"/><circle cx="15.2" cy="-132.5" r="0.9" opacity="0.78"/><circle cx="115.5" cy="-20.7" r="1.7" opacity="0.56"/><circle cx="59.1" cy="93.1" r="0.7" opacity="0.25"/><circle cx="45.6" cy="-60.2" r="1.2" opacity="0.75"/><circle cx="-19.2" cy="101.0" r="1.7" opacity="0.44"/><circle cx="-77.8" cy="-31.4" r="2.0" opacity="0.61"/><circle cx="-41.3" cy="-54.5" r="1.9" opacity="0.56"/><circle cx="-109.8" cy="21.9" r="1.5" opacity="0.38"/><circle cx="-74.8" cy="-0.6" r="1.7" opacity="0.28"/><circle cx="20.1" cy="-109.5" r="1.5" opacity="0.70"/><circle cx="-18.9" cy="79.4" r="1.9" opacity="0.29"/><circle cx="83.2" cy="-60.8" r="0.8" opacity="0.73"/><circle cx="75.2" cy="-76.1" r="1.9" opacity="0.35"/><circle cx="99.3" cy="-48.8" r="2.1" opacity="0.80"/><circle cx="125.3" cy="-28.8" r="1.4" opacity="0.32"/><circle cx="-15.4" cy="-115.8" r="1.8" opacity="0.66"/><circle cx="-11.6" cy="67.4" r="1.2" opacity="0.43"/><circle cx="-94.3" cy="-37.6" r="1.1" opacity="0.59"/><circle cx="16.0" cy="-114.5" r="1.5" opacity="0.72"/><circle cx="28.3" cy="-93.8" r="1.8" opacity="0.60"/><circle cx="-126.8" cy="-41.0" r="1.5" opacity="0.63"/><circle cx="122.0" cy="-57.9" r="1.7" opacity="0.62"/><circle cx="-7.4" cy="-79.6" r="1.9" opacity="0.65"/><circle cx="-106.1" cy="-33.1" r="0.8" opacity="0.73"/><circle cx="79.4" cy="41.6" r="0.8" opacity="0.27"/><circle cx="32.1" cy="-97.9" r="1.0" opacity="0.36"/><circle cx="79.1" cy="-27.8" r="0.8" opacity="0.79"/><circle cx="10.7" cy="-90.5" r="1.4" opacity="0.78"/><circle cx="-73.3" cy="58.6" r="1.6" opacity="0.41"/><circle cx="-33.4" cy="-108.7" r="1.3" opacity="0.72"/><circle cx="80.2" cy="-23.2" r="1.0" opacity="0.30"/><circle cx="-43.9" cy="-48.9" r="0.7" opacity="0.69"/><circle cx="-80.1" cy="42.9" r="1.2" opacity="0.64"/><circle cx="109.9" cy="-45.9" r="2.1" opacity="0.58"/><circle cx="-124.5" cy="-56.4" r="1.1" opacity="0.76"/><circle cx="7.7" cy="-139.1" r="1.5" opacity="0.58"/><circle cx="88.8" cy="5.2" r="2.0" opacity="0.53"/><circle cx="78.9" cy="130.7" r="1.9" opacity="0.35"/><circle cx="-52.9" cy="-81.5" r="1.5" opacity="0.70"/><circle cx="57.2" cy="44.4" r="2.1" opacity="0.31"/><circle cx="63.3" cy="-64.6" r="1.5" opacity="0.29"/><circle cx="-28.0" cy="106.6" r="1.4" opacity="0.36"/><circle cx="-50.3" cy="121.1" r="1.5" opacity="0.77"/><circle cx="-58.4" cy="114.2" r="0.9" opacity="0.66"/><circle cx="116.4" cy="-32.3" r="1.5" opacity="0.42"/><circle cx="66.0" cy="75.5" r="1.4" opacity="0.27"/><circle cx="79.3" cy="37.4" r="1.3" opacity="0.38"/><circle cx="41.1" cy="-108.4" r="1.0" opacity="0.58"/><circle cx="-102.4" cy="-25.0" r="1.3" opacity="0.28"/><circle cx="65.1" cy="-63.5" r="1.5" opacity="0.40"/><circle cx="-75.4" cy="85.5" r="1.1" opacity="0.74"/><circle cx="-37.2" cy="-111.1" r="1.5" opacity="0.75"/><circle cx="132.6" cy="-51.6" r="1.7" opacity="0.31"/><circle cx="-96.0" cy="-75.8" r="1.0" opacity="0.46"/><circle cx="-38.6" cy="-78.2" r="1.3" opacity="0.73"/><circle cx="77.1" cy="109.0" r="1.7" opacity="0.59"/><circle cx="5.9" cy="108.3" r="1.6" opacity="0.27"/><circle cx="-89.5" cy="89.0" r="0.8" opacity="0.35"/><circle cx="25.8" cy="-54.8" r="2.1" opacity="0.66"/><circle cx="-36.5" cy="-94.5" r="2.0" opacity="0.37"/><circle cx="-59.7" cy="99.5" r="2.1" opacity="0.61"/><circle cx="-37.5" cy="-124.9" r="1.6" opacity="0.26"/><circle cx="-103.5" cy="96.1" r="1.0" opacity="0.74"/><circle cx="-1.3" cy="-108.6" r="1.9" opacity="0.80"/><circle cx="63.4" cy="120.9" r="1.1" opacity="0.66"/><circle cx="-88.8" cy="113.4" r="1.0" opacity="0.43"/><circle cx="111.4" cy="5.9" r="1.3" opacity="0.26"/><circle cx="-17.3" cy="88.2" r="2.0" opacity="0.73"/><circle cx="-15.5" cy="-112.2" r="1.2" opacity="0.76"/><circle cx="25.3" cy="93.0" r="1.8" opacity="0.59"/><circle cx="94.3" cy="64.2" r="1.0" opacity="0.53"/><circle cx="-103.3" cy="26.2" r="2.1" opacity="0.79"/><circle cx="-91.6" cy="55.8" r="1.5" opacity="0.55"/><circle cx="58.7" cy="99.0" r="2.0" opacity="0.61"/><circle cx="93.8" cy="98.0" r="0.7" opacity="0.76"/><circle cx="29.6" cy="80.8" r="1.3" opacity="0.58"/><circle cx="-114.4" cy="-21.3" r="1.5" opacity="0.29"/><circle cx="113.7" cy="-23.7" r="1.7" opacity="0.45"/><circle cx="29.0" cy="-99.4" r="1.9" opacity="0.74"/><circle cx="130.3" cy="-5.0" r="1.2" opacity="0.60"/><circle cx="74.3" cy="-78.3" r="0.7" opacity="0.64"/><circle cx="-7.7" cy="-149.6" r="0.9" opacity="0.45"/><circle cx="-67.6" cy="107.0" r="1.6" opacity="0.58"/><circle cx="-137.5" cy="-53.9" r="1.7" opacity="0.36"/><circle cx="69.9" cy="114.2" r="0.9" opacity="0.76"/><circle cx="-32.7" cy="-61.2" r="0.7" opacity="0.28"/><circle cx="-44.6" cy="111.6" r="0.9" opacity="0.39"/><circle cx="-51.3" cy="90.0" r="1.1" opacity="0.77"/><circle cx="43.4" cy="82.5" r="1.7" opacity="0.38"/><circle cx="138.2" cy="-3.8" r="1.6" opacity="0.52"/><circle cx="-134.5" cy="-30.4" r="1.9" opacity="0.74"/><circle cx="72.2" cy="-66.5" r="1.5" opacity="0.54"/><circle cx="92.1" cy="24.6" r="1.2" opacity="0.52"/><circle cx="88.7" cy="40.8" r="1.9" opacity="0.60"/><circle cx="93.3" cy="87.1" r="1.9" opacity="0.76"/><circle cx="7.8" cy="-138.0" r="1.1" opacity="0.43"/><circle cx="-102.4" cy="-63.9" r="1.4" opacity="0.53"/><circle cx="94.2" cy="1.6" r="1.0" opacity="0.57"/><circle cx="8.0" cy="-139.1" r="0.9" opacity="0.35"/><circle cx="119.3" cy="-65.5" r="1.0" opacity="0.68"/><circle cx="62.1" cy="74.4" r="1.2" opacity="0.26"/><circle cx="-97.2" cy="-43.8" r="0.9" opacity="0.66"/><circle cx="-68.0" cy="-56.6" r="1.5" opacity="0.61"/><circle cx="108.8" cy="-40.0" r="2.0" opacity="0.55"/><circle cx="-62.4" cy="-6.2" r="1.3" opacity="0.51"/><circle cx="-80.2" cy="-44.6" r="0.7" opacity="0.31"/><circle cx="108.4" cy="-60.7" r="1.9" opacity="0.65"/><circle cx="-120.1" cy="-32.2" r="0.8" opacity="0.77"/><circle cx="21.9" cy="-89.9" r="1.2" opacity="0.41"/><circle cx="94.9" cy="6.8" r="1.8" opacity="0.38"/><circle cx="136.6" cy="-47.0" r="0.9" opacity="0.74"/><circle cx="63.1" cy="-21.5" r="1.7" opacity="0.67"/><circle cx="70.4" cy="-52.8" r="1.0" opacity="0.32"/><circle cx="-110.3" cy="-77.9" r="1.8" opacity="0.29"/><circle cx="37.1" cy="-63.3" r="1.3" opacity="0.48"/><circle cx="-22.2" cy="-102.3" r="1.8" opacity="0.29"/><circle cx="-35.2" cy="-86.3" r="1.6" opacity="0.27"/><circle cx="7.2" cy="-112.8" r="1.3" opacity="0.78"/><circle cx="63.4" cy="19.5" r="1.1" opacity="0.56"/><circle cx="-28.5" cy="70.6" r="1.7" opacity="0.68"/><circle cx="-56.0" cy="-43.1" r="1.6" opacity="0.36"/><circle cx="-57.0" cy="77.9" r="1.1" opacity="0.41"/><circle cx="89.2" cy="-4.2" r="2.1" opacity="0.53"/><circle cx="5.3" cy="-129.0" r="1.3" opacity="0.63"/><circle cx="-61.8" cy="10.4" r="1.3" opacity="0.37"/><circle cx="-94.0" cy="121.0" r="1.1" opacity="0.64"/><circle cx="-26.9" cy="-92.0" r="0.9" opacity="0.49"/><circle cx="88.6" cy="3.3" r="1.1" opacity="0.78"/><circle cx="66.7" cy="21.5" r="2.0" opacity="0.31"/><circle cx="58.8" cy="95.5" r="1.8" opacity="0.58"/><circle cx="108.1" cy="73.5" r="1.3" opacity="0.76"/><circle cx="-106.2" cy="-43.8" r="1.3" opacity="0.72"/><circle cx="-112.2" cy="-21.5" r="1.8" opacity="0.37"/><circle cx="88.6" cy="62.1" r="1.1" opacity="0.60"/><circle cx="20.2" cy="-121.2" r="0.8" opacity="0.31"/><circle cx="-82.9" cy="-30.3" r="1.4" opacity="0.48"/><circle cx="36.9" cy="-76.3" r="0.8" opacity="0.74"/><circle cx="88.5" cy="33.2" r="1.4" opacity="0.67"/><circle cx="-71.1" cy="13.3" r="1.1" opacity="0.64"/><circle cx="77.1" cy="21.3" r="0.9" opacity="0.26"/><circle cx="-11.0" cy="-100.0" r="1.3" opacity="0.54"/><circle cx="105.3" cy="-43.5" r="1.3" opacity="0.56"/><circle cx="131.0" cy="-36.0" r="0.9" opacity="0.70"/><circle cx="102.5" cy="-3.8" r="1.5" opacity="0.73"/><circle cx="-146.7" cy="-48.1" r="1.0" opacity="0.48"/><circle cx="-105.7" cy="-20.0" r="1.2" opacity="0.43"/><circle cx="46.1" cy="95.6" r="1.7" opacity="0.45"/><circle cx="-55.5" cy="-85.0" r="1.4" opacity="0.78"/><circle cx="92.4" cy="56.9" r="1.7" opacity="0.61"/><circle cx="75.8" cy="73.7" r="1.9" opacity="0.59"/><circle cx="-113.4" cy="-43.6" r="1.2" opacity="0.78"/><circle cx="-42.7" cy="-98.1" r="0.8" opacity="0.40"/><circle cx="127.5" cy="-42.5" r="1.4" opacity="0.36"/><circle cx="-76.4" cy="16.7" r="0.9" opacity="0.68"/><circle cx="-43.4" cy="88.9" r="1.9" opacity="0.33"/><circle cx="59.2" cy="118.2" r="1.4" opacity="0.50"/><circle cx="-30.2" cy="-43.6" r="1.1" opacity="0.75"/><circle cx="22.6" cy="72.3" r="1.5" opacity="0.63"/><circle cx="91.7" cy="-61.2" r="1.3" opacity="0.49"/><circle cx="21.5" cy="90.9" r="2.0" opacity="0.43"/><circle cx="92.8" cy="-0.0" r="1.2" opacity="0.44"/><circle cx="-133.2" cy="-35.2" r="1.8" opacity="0.28"/><circle cx="25.0" cy="-59.7" r="1.9" opacity="0.78"/><circle cx="130.8" cy="-48.1" r="1.7" opacity="0.69"/><circle cx="79.2" cy="83.7" r="1.2" opacity="0.58"/><circle cx="-82.2" cy="90.2" r="1.5" opacity="0.43"/><circle cx="-96.1" cy="-10.1" r="1.8" opacity="0.69"/><circle cx="-22.7" cy="-70.3" r="1.0" opacity="0.49"/><circle cx="-53.0" cy="-64.5" r="1.0" opacity="0.75"/><circle cx="96.6" cy="-66.7" r="1.5" opacity="0.47"/><circle cx="-30.4" cy="101.3" r="1.6" opacity="0.57"/><circle cx="-12.9" cy="101.3" r="1.6" opacity="0.73"/><circle cx="-39.5" cy="-86.6" r="0.8" opacity="0.41"/><circle cx="34.7" cy="-56.0" r="1.3" opacity="0.60"/><circle cx="-42.6" cy="-130.3" r="1.2" opacity="0.43"/><circle cx="65.0" cy="-21.2" r="1.5" opacity="0.74"/><circle cx="-75.0" cy="95.9" r="1.0" opacity="0.79"/><circle cx="73.3" cy="-24.9" r="1.8" opacity="0.58"/><circle cx="-162.9" cy="-49.5" r="1.3" opacity="0.66"/><circle cx="101.7" cy="-32.7" r="1.5" opacity="0.42"/><circle cx="-89.6" cy="-47.1" r="1.3" opacity="0.59"/><circle cx="-3.2" cy="-126.9" r="1.4" opacity="0.49"/><circle cx="54.2" cy="103.7" r="0.9" opacity="0.35"/><circle cx="-21.2" cy="65.4" r="0.8" opacity="0.44"/><circle cx="-97.6" cy="65.6" r="2.1" opacity="0.68"/><circle cx="-118.5" cy="-20.5" r="1.3" opacity="0.66"/><circle cx="32.3" cy="-83.6" r="0.9" opacity="0.65"/><circle cx="80.3" cy="-51.8" r="0.9" opacity="0.67"/><circle cx="-80.1" cy="99.7" r="1.5" opacity="0.48"/><circle cx="-128.8" cy="-39.5" r="1.6" opacity="0.56"/><circle cx="79.0" cy="-42.0" r="0.8" opacity="0.69"/><circle cx="-24.5" cy="-109.2" r="1.6" opacity="0.40"/><circle cx="103.0" cy="45.8" r="1.6" opacity="0.69"/><circle cx="133.2" cy="-20.6" r="1.7" opacity="0.50"/><circle cx="-16.0" cy="-71.2" r="1.6" opacity="0.59"/><circle cx="51.4" cy="83.1" r="1.7" opacity="0.50"/><circle cx="11.6" cy="92.9" r="1.7" opacity="0.56"/><circle cx="48.0" cy="82.0" r="0.9" opacity="0.29"/><circle cx="19.2" cy="-128.6" r="1.3" opacity="0.27"/><circle cx="-27.5" cy="78.2" r="0.9" opacity="0.64"/><circle cx="-93.0" cy="19.6" r="1.8" opacity="0.26"/><circle cx="90.4" cy="-60.6" r="1.9" opacity="0.65"/><circle cx="93.7" cy="-74.3" r="0.8" opacity="0.39"/><circle cx="6.4" cy="108.7" r="1.4" opacity="0.73"/><circle cx="55.6" cy="101.9" r="2.0" opacity="0.65"/><circle cx="-72.2" cy="106.8" r="1.7" opacity="0.54"/><circle cx="65.9" cy="102.7" r="1.9" opacity="0.31"/><circle cx="-74.9" cy="105.5" r="1.9" opacity="0.36"/><circle cx="46.9" cy="-82.6" r="1.3" opacity="0.27"/><circle cx="-58.5" cy="100.6" r="1.2" opacity="0.47"/><circle cx="-61.7" cy="-37.7" r="0.8" opacity="0.53"/><circle cx="11.8" cy="-125.8" r="1.2" opacity="0.37"/><circle cx="-77.1" cy="115.8" r="1.7" opacity="0.47"/><circle cx="-60.8" cy="-64.1" r="0.8" opacity="0.79"/><circle cx="-18.8" cy="83.9" r="2.0" opacity="0.73"/><circle cx="44.1" cy="85.1" r="1.7" opacity="0.49"/><circle cx="85.1" cy="-4.3" r="1.9" opacity="0.37"/><circle cx="90.8" cy="113.8" r="1.6" opacity="0.62"/><circle cx="100.1" cy="4.8" r="1.9" opacity="0.28"/><circle cx="-24.6" cy="-114.8" r="1.1" opacity="0.64"/><circle cx="-82.7" cy="110.8" r="1.9" opacity="0.53"/><circle cx="125.5" cy="-57.2" r="2.0" opacity="0.55"/><circle cx="-55.0" cy="-63.8" r="2.0" opacity="0.71"/><circle cx="3.7" cy="-99.1" r="1.5" opacity="0.42"/><circle cx="87.6" cy="1.8" r="1.4" opacity="0.63"/><circle cx="-49.0" cy="97.0" r="1.8" opacity="0.29"/><circle cx="-73.7" cy="-89.3" r="0.8" opacity="0.55"/><circle cx="67.5" cy="96.5" r="1.8" opacity="0.34"/><circle cx="-17.4" cy="-91.5" r="0.8" opacity="0.30"/><circle cx="86.3" cy="9.4" r="1.7" opacity="0.42"/><circle cx="84.8" cy="32.4" r="1.1" opacity="0.32"/><circle cx="-20.2" cy="-89.0" r="0.8" opacity="0.74"/><circle cx="84.2" cy="-52.6" r="0.9" opacity="0.41"/><circle cx="-34.3" cy="61.6" r="2.1" opacity="0.37"/><circle cx="-52.9" cy="-62.6" r="1.9" opacity="0.67"/><circle cx="-22.6" cy="-99.4" r="1.8" opacity="0.28"/><circle cx="-116.2" cy="-58.2" r="0.9" opacity="0.57"/><circle cx="22.4" cy="66.3" r="1.4" opacity="0.28"/><circle cx="91.9" cy="-18.9" r="2.0" opacity="0.33"/><circle cx="-55.3" cy="66.7" r="1.9" opacity="0.36"/><circle cx="-7.6" cy="-120.6" r="2.0" opacity="0.51"/><circle cx="84.7" cy="87.3" r="2.1" opacity="0.55"/><circle cx="107.3" cy="-4.8" r="2.1" opacity="0.72"/><circle cx="99.4" cy="-49.0" r="1.1" opacity="0.76"/><circle cx="61.3" cy="104.2" r="1.7" opacity="0.56"/><circle cx="-67.2" cy="-9.6" r="1.8" opacity="0.66"/><circle cx="90.1" cy="58.6" r="0.9" opacity="0.37"/><circle cx="-135.7" cy="-51.2" r="1.1" opacity="0.55"/><circle cx="8.1" cy="-118.9" r="1.2" opacity="0.31"/><circle cx="-27.2" cy="-84.0" r="1.1" opacity="0.61"/><circle cx="41.5" cy="43.3" r="1.2" opacity="0.62"/><circle cx="-89.6" cy="-19.9" r="1.0" opacity="0.74"/><circle cx="-84.1" cy="33.5" r="1.4" opacity="0.67"/><circle cx="-71.5" cy="23.1" r="1.1" opacity="0.44"/><circle cx="-78.7" cy="58.5" r="2.0" opacity="0.57"/><circle cx="36.3" cy="87.8" r="0.7" opacity="0.64"/><circle cx="-65.7" cy="-54.5" r="1.2" opacity="0.56"/><circle cx="-100.5" cy="-18.0" r="1.3" opacity="0.60"/><circle cx="92.7" cy="134.4" r="1.1" opacity="0.47"/><circle cx="13.8" cy="-60.8" r="1.6" opacity="0.31"/><circle cx="-107.4" cy="-2.3" r="1.5" opacity="0.35"/><circle cx="8.6" cy="98.1" r="1.5" opacity="0.60"/><circle cx="-31.4" cy="96.2" r="1.5" opacity="0.75"/><circle cx="36.0" cy="-130.0" r="1.2" opacity="0.42"/><circle cx="8.5" cy="97.2" r="1.7" opacity="0.53"/><circle cx="-26.5" cy="-78.2" r="1.8" opacity="0.41"/><circle cx="-134.2" cy="-44.2" r="1.1" opacity="0.57"/><circle cx="-118.8" cy="-37.2" r="1.3" opacity="0.76"/><circle cx="-120.8" cy="-69.1" r="1.0" opacity="0.58"/><circle cx="-26.4" cy="-81.7" r="0.8" opacity="0.37"/><circle cx="-73.5" cy="70.0" r="1.3" opacity="0.57"/><circle cx="120.0" cy="-41.7" r="1.8" opacity="0.64"/><circle cx="-57.2" cy="-77.4" r="1.7" opacity="0.63"/><circle cx="20.3" cy="-115.5" r="1.3" opacity="0.64"/><circle cx="81.0" cy="-7.5" r="2.0" opacity="0.62"/><circle cx="-157.9" cy="17.8" r="0.7" opacity="0.18"/><circle cx="-143.9" cy="-96.5" r="0.6" opacity="0.16"/><circle cx="112.5" cy="85.2" r="0.8" opacity="0.21"/><circle cx="-66.2" cy="82.8" r="0.9" opacity="0.13"/><circle cx="-66.5" cy="8.8" r="0.9" opacity="0.21"/><circle cx="-83.3" cy="52.1" r="1.1" opacity="0.15"/><circle cx="-169.4" cy="-29.2" r="0.8" opacity="0.19"/><circle cx="-50.7" cy="-112.5" r="1.0" opacity="0.30"/><circle cx="11.9" cy="123.5" r="0.8" opacity="0.20"/><circle cx="-49.9" cy="-58.2" r="0.7" opacity="0.15"/><circle cx="-90.2" cy="38.6" r="0.7" opacity="0.31"/><circle cx="-72.3" cy="-66.6" r="0.6" opacity="0.24"/><circle cx="-106.0" cy="-79.0" r="0.5" opacity="0.23"/><circle cx="38.4" cy="-125.8" r="1.0" opacity="0.18"/><circle cx="-65.0" cy="61.2" r="1.0" opacity="0.26"/><circle cx="-121.0" cy="-31.2" r="0.7" opacity="0.31"/><circle cx="127.6" cy="31.9" r="0.7" opacity="0.28"/><circle cx="131.0" cy="-27.4" r="1.0" opacity="0.15"/><circle cx="117.3" cy="-7.8" r="1.1" opacity="0.11"/><circle cx="-71.6" cy="127.5" r="0.6" opacity="0.10"/><circle cx="-67.5" cy="129.5" r="1.1" opacity="0.14"/><circle cx="-135.7" cy="-90.6" r="1.0" opacity="0.24"/><circle cx="-83.3" cy="4.8" r="0.7" opacity="0.22"/><circle cx="-47.6" cy="138.7" r="0.7" opacity="0.24"/><circle cx="35.3" cy="140.6" r="1.1" opacity="0.30"/><circle cx="-147.2" cy="81.9" r="0.6" opacity="0.19"/><circle cx="-24.2" cy="106.5" r="0.5" opacity="0.18"/><circle cx="-124.6" cy="-86.3" r="0.8" opacity="0.30"/><circle cx="-68.5" cy="-134.2" r="1.1" opacity="0.18"/><circle cx="10.9" cy="-121.0" r="0.7" opacity="0.25"/><circle cx="-10.5" cy="-37.2" r="1.0" opacity="0.31"/><circle cx="166.4" cy="35.5" r="0.8" opacity="0.30"/><circle cx="-92.4" cy="73.5" r="1.0" opacity="0.17"/><circle cx="14.6" cy="141.1" r="0.7" opacity="0.11"/><circle cx="-41.8" cy="160.3" r="1.0" opacity="0.13"/><circle cx="-135.3" cy="-8.1" r="0.6" opacity="0.28"/><circle cx="140.1" cy="-22.8" r="1.1" opacity="0.19"/><circle cx="1.5" cy="143.9" r="1.1" opacity="0.26"/><circle cx="102.1" cy="141.9" r="1.1" opacity="0.25"/><circle cx="16.2" cy="70.8" r="0.6" opacity="0.27"/><circle cx="-165.6" cy="-53.5" r="0.6" opacity="0.18"/><circle cx="-30.5" cy="158.5" r="1.0" opacity="0.26"/><circle cx="-90.8" cy="2.4" r="0.8" opacity="0.13"/><circle cx="-31.8" cy="-132.3" r="0.9" opacity="0.29"/><circle cx="93.7" cy="102.3" r="0.6" opacity="0.16"/><circle cx="-72.1" cy="-102.4" r="1.1" opacity="0.15"/><circle cx="-68.2" cy="83.2" r="0.7" opacity="0.25"/><circle cx="-57.1" cy="94.8" r="1.0" opacity="0.12"/><circle cx="-70.0" cy="-101.4" r="0.8" opacity="0.20"/><circle cx="29.9" cy="55.3" r="1.0" opacity="0.17"/><circle cx="0.4" cy="78.6" r="0.9" opacity="0.25"/><circle cx="-21.4" cy="-17.1" r="0.8" opacity="0.19"/><circle cx="67.6" cy="135.0" r="0.8" opacity="0.29"/><circle cx="-85.9" cy="3.4" r="1.1" opacity="0.11"/><circle cx="-61.3" cy="85.8" r="0.6" opacity="0.24"/><circle cx="-53.8" cy="161.2" r="1.1" opacity="0.11"/><circle cx="47.7" cy="134.7" r="1.0" opacity="0.15"/><circle cx="-90.1" cy="148.6" r="1.2" opacity="0.18"/><circle cx="-50.7" cy="-164.8" r="1.0" opacity="0.19"/><circle cx="122.4" cy="-53.4" r="1.0" opacity="0.30"/><circle cx="54.4" cy="19.2" r="0.5" opacity="0.16"/><circle cx="145.7" cy="-26.4" r="0.8" opacity="0.23"/><circle cx="-113.5" cy="45.0" r="0.7" opacity="0.30"/><circle cx="-0.7" cy="-42.3" r="0.9" opacity="0.31"/><circle cx="-47.1" cy="41.3" r="0.5" opacity="0.22"/><circle cx="-89.8" cy="93.4" r="1.0" opacity="0.20"/><circle cx="-105.5" cy="-84.5" r="0.9" opacity="0.21"/><circle cx="22.4" cy="88.4" r="1.0" opacity="0.31"/><circle cx="31.5" cy="24.6" r="0.8" opacity="0.31"/><circle cx="60.2" cy="-56.2" r="0.9" opacity="0.12"/><circle cx="15.6" cy="-42.9" r="1.2" opacity="0.18"/><circle cx="-37.6" cy="95.2" r="0.6" opacity="0.18"/><circle cx="7.7" cy="30.7" r="0.8" opacity="0.28"/><circle cx="6.5" cy="-128.8" r="0.6" opacity="0.20"/><circle cx="-3.5" cy="118.8" r="1.1" opacity="0.14"/><circle cx="-117.2" cy="-24.8" r="0.8" opacity="0.12"/><circle cx="142.7" cy="-83.8" r="0.7" opacity="0.29"/><circle cx="-155.7" cy="45.1" r="0.7" opacity="0.11"/><circle cx="104.9" cy="-8.3" r="0.5" opacity="0.15"/><circle cx="-79.7" cy="138.3" r="1.2" opacity="0.16"/><circle cx="43.2" cy="41.6" r="1.2" opacity="0.20"/><circle cx="66.3" cy="71.2" r="0.9" opacity="0.24"/><circle cx="-150.5" cy="-32.3" r="0.8" opacity="0.28"/><circle cx="-54.2" cy="-125.0" r="0.6" opacity="0.17"/><circle cx="-28.5" cy="161.1" r="1.1" opacity="0.25"/><circle cx="-27.2" cy="-58.7" r="0.5" opacity="0.12"/><circle cx="-88.9" cy="31.0" r="1.2" opacity="0.12"/><circle cx="-69.8" cy="-67.7" r="0.6" opacity="0.28"/><circle cx="52.5" cy="-109.0" r="0.8" opacity="0.13"/><circle cx="-121.3" cy="-90.4" r="1.1" opacity="0.28"/><circle cx="26.7" cy="-72.3" r="1.1" opacity="0.12"/><circle cx="10.6" cy="128.8" r="1.0" opacity="0.24"/><circle cx="-110.9" cy="-97.8" r="0.8" opacity="0.11"/><circle cx="-28.7" cy="130.0" r="1.0" opacity="0.19"/><circle cx="-153.6" cy="-50.2" r="0.9" opacity="0.21"/><circle cx="-46.4" cy="31.9" r="0.8" opacity="0.31"/><circle cx="-118.8" cy="-5.9" r="1.0" opacity="0.15"/><circle cx="-81.2" cy="29.8" r="0.9" opacity="0.21"/><circle cx="44.0" cy="-146.0" r="0.8" opacity="0.32"/><circle cx="-99.9" cy="-43.6" r="0.6" opacity="0.10"/><circle cx="-83.7" cy="108.5" r="0.7" opacity="0.13"/><circle cx="-61.9" cy="9.9" r="0.7" opacity="0.21"/><circle cx="-17.6" cy="-100.4" r="1.0" opacity="0.17"/><circle cx="100.4" cy="119.5" r="1.0" opacity="0.24"/><circle cx="-4.6" cy="-125.2" r="0.5" opacity="0.13"/><circle cx="-137.1" cy="-36.3" r="0.5" opacity="0.26"/><circle cx="116.9" cy="-69.1" r="1.1" opacity="0.21"/><circle cx="0.5" cy="-28.1" r="0.9" opacity="0.26"/><circle cx="41.4" cy="-162.9" r="0.8" opacity="0.11"/><circle cx="-6.0" cy="-173.6" r="1.2" opacity="0.29"/><circle cx="143.1" cy="20.8" r="1.1" opacity="0.17"/><circle cx="-99.3" cy="-91.1" r="0.8" opacity="0.30"/><circle cx="60.4" cy="40.2" r="1.0" opacity="0.27"/><circle cx="-162.1" cy="18.9" r="0.6" opacity="0.15"/><circle cx="155.1" cy="39.9" r="0.7" opacity="0.23"/><circle cx="-128.2" cy="14.0" r="0.7" opacity="0.13"/><circle cx="37.7" cy="-110.4" r="0.7" opacity="0.22"/><circle cx="144.2" cy="44.9" r="0.7" opacity="0.17"/><circle cx="-3.5" cy="36.4" r="1.0" opacity="0.25"/><circle cx="39.9" cy="-113.5" r="1.1" opacity="0.19"/><circle cx="-154.0" cy="-35.3" r="0.7" opacity="0.20"/><circle cx="-25.0" cy="32.7" r="1.2" opacity="0.29"/><circle cx="3.8" cy="-19.0" r="1.1" opacity="0.13"/><circle cx="89.2" cy="-58.2" r="0.5" opacity="0.27"/><circle cx="156.9" cy="24.6" r="0.6" opacity="0.28"/><circle cx="59.4" cy="17.5" r="1.0" opacity="0.23"/><circle cx="-10.8" cy="-61.1" r="0.9" opacity="0.29"/><circle cx="60.9" cy="-149.4" r="1.0" opacity="0.28"/><circle cx="-120.3" cy="-7.1" r="0.9" opacity="0.28"/><circle cx="35.8" cy="84.3" r="1.1" opacity="0.15"/><circle cx="114.0" cy="107.0" r="1.2" opacity="0.13"/><circle cx="120.8" cy="31.4" r="0.9" opacity="0.24"/><circle cx="-92.0" cy="-79.9" r="0.6" opacity="0.18"/><circle cx="-171.6" cy="28.3" r="0.8" opacity="0.24"/><circle cx="-75.6" cy="-115.2" r="1.0" opacity="0.12"/><circle cx="12.8" cy="77.6" r="0.8" opacity="0.17"/><circle cx="41.7" cy="-33.6" r="0.5" opacity="0.26"/><circle cx="36.1" cy="15.0" r="0.7" opacity="0.19"/><circle cx="-134.3" cy="-0.4" r="1.0" opacity="0.30"/><circle cx="-6.5" cy="117.5" r="0.8" opacity="0.14"/><circle cx="-150.2" cy="-58.9" r="0.7" opacity="0.14"/><circle cx="95.8" cy="55.8" r="1.2" opacity="0.24"/><circle cx="128.4" cy="114.9" r="0.7" opacity="0.20"/><circle cx="-141.9" cy="-98.2" r="1.1" opacity="0.18"/><circle cx="130.5" cy="-34.0" r="1.1" opacity="0.17"/><circle cx="-102.0" cy="-108.6" r="1.2" opacity="0.29"/><circle cx="-40.1" cy="-29.1" r="1.0" opacity="0.13"/><circle cx="155.8" cy="-69.9" r="1.1" opacity="0.12"/><circle cx="-111.9" cy="-83.2" r="1.0" opacity="0.29"/><circle cx="54.1" cy="56.1" r="0.5" opacity="0.32"/><circle cx="-134.4" cy="13.9" r="1.1" opacity="0.14"/><circle cx="-65.5" cy="125.1" r="0.7" opacity="0.26"/><circle cx="-110.8" cy="74.6" r="0.9" opacity="0.18"/><circle cx="156.7" cy="-26.2" r="0.7" opacity="0.22"/><circle cx="-66.8" cy="-51.5" r="0.6" opacity="0.19"/><circle cx="-136.0" cy="-84.3" r="0.9" opacity="0.21"/><circle cx="-33.7" cy="8.2" r="0.7" opacity="0.27"/><circle cx="-31.5" cy="-39.7" r="1.1" opacity="0.29"/><circle cx="90.9" cy="-122.0" r="0.7" opacity="0.16"/><circle cx="-78.9" cy="80.9" r="0.5" opacity="0.14"/><circle cx="-61.8" cy="-148.6" r="0.5" opacity="0.14"/><circle cx="8.0" cy="158.9" r="0.8" opacity="0.16"/><circle cx="-113.6" cy="-97.4" r="0.9" opacity="0.23"/><circle cx="38.5" cy="-124.0" r="0.9" opacity="0.19"/><circle cx="113.5" cy="-125.0" r="0.9" opacity="0.23"/><circle cx="44.3" cy="-40.0" r="0.7" opacity="0.17"/><circle cx="-131.6" cy="-80.5" r="0.9" opacity="0.22"/><circle cx="18.3" cy="-103.3" r="1.0" opacity="0.27"/><circle cx="-149.0" cy="30.7" r="0.5" opacity="0.24"/><circle cx="-20.8" cy="-144.4" r="0.6" opacity="0.21"/><circle cx="-97.3" cy="-110.9" r="1.2" opacity="0.12"/><circle cx="31.1" cy="139.5" r="0.5" opacity="0.20"/><circle cx="132.4" cy="42.9" r="0.9" opacity="0.12"/><circle cx="62.3" cy="80.8" r="0.7" opacity="0.21"/><circle cx="-85.2" cy="-52.6" r="0.5" opacity="0.11"/><circle cx="46.9" cy="-60.2" r="1.2" opacity="0.19"/><circle cx="63.6" cy="115.8" r="0.6" opacity="0.15"/><circle cx="-89.4" cy="-57.1" r="0.6" opacity="0.24"/><circle cx="-1.9" cy="171.6" r="0.6" opacity="0.14"/><circle cx="-33.5" cy="153.5" r="1.1" opacity="0.28"/><circle cx="17.3" cy="109.2" r="0.9" opacity="0.22"/><circle cx="140.8" cy="-62.7" r="0.9" opacity="0.13"/><circle cx="174.2" cy="-3.7" r="1.1" opacity="0.27"/><circle cx="-1.2" cy="-169.6" r="1.0" opacity="0.23"/><circle cx="-131.8" cy="-36.7" r="0.5" opacity="0.24"/><circle cx="132.7" cy="94.9" r="0.6" opacity="0.16"/><circle cx="-1.6" cy="-68.9" r="0.6" opacity="0.21"/><circle cx="160.1" cy="-65.4" r="0.6" opacity="0.10"/><circle cx="73.0" cy="138.0" r="1.0" opacity="0.28"/><circle cx="-114.3" cy="-5.5" r="1.1" opacity="0.18"/><circle cx="57.8" cy="-119.9" r="0.6" opacity="0.11"/><circle cx="-100.7" cy="10.3" r="1.2" opacity="0.11"/><circle cx="-150.1" cy="18.7" r="0.7" opacity="0.25"/><circle cx="-61.6" cy="54.4" r="0.6" opacity="0.23"/><circle cx="-61.8" cy="-114.9" r="0.7" opacity="0.12"/><circle cx="72.7" cy="146.0" r="0.8" opacity="0.23"/><circle cx="41.4" cy="75.5" r="0.5" opacity="0.32"/><circle cx="-10.4" cy="114.4" r="0.6" opacity="0.20"/><circle cx="106.5" cy="-18.5" r="0.5" opacity="0.19"/><circle cx="-79.1" cy="-64.7" r="0.5" opacity="0.25"/><circle cx="-152.4" cy="65.5" r="1.2" opacity="0.23"/><circle cx="11.7" cy="-150.1" r="0.6" opacity="0.23"/><circle cx="19.5" cy="-153.8" r="0.9" opacity="0.26"/><circle cx="52.8" cy="-149.8" r="0.7" opacity="0.32"/><circle cx="39.4" cy="-36.3" r="0.7" opacity="0.12"/><circle cx="-65.9" cy="-10.8" r="0.8" opacity="0.18"/><circle cx="-85.4" cy="-48.2" r="0.6" opacity="0.10"/><circle cx="88.3" cy="-62.6" r="0.9" opacity="0.12"/><circle cx="115.8" cy="54.5" r="0.9" opacity="0.30"/><circle cx="-15.4" cy="163.2" r="1.2" opacity="0.18"/><circle cx="-46.6" cy="-23.0" r="1.0" opacity="0.28"/><circle cx="66.4" cy="-119.1" r="0.7" opacity="0.13"/><circle cx="-123.8" cy="61.7" r="0.5" opacity="0.17"/><circle cx="85.4" cy="-105.6" r="1.1" opacity="0.13"/><circle cx="-85.9" cy="-4.5" r="0.9" opacity="0.31"/><circle cx="-112.8" cy="-128.8" r="1.0" opacity="0.15"/><circle cx="70.0" cy="-125.4" r="1.0" opacity="0.30"/><circle cx="104.8" cy="111.9" r="1.1" opacity="0.10"/><circle cx="-108.8" cy="-60.9" r="0.8" opacity="0.17"/><circle cx="105.6" cy="70.8" r="1.1" opacity="0.27"/></g>
+<path d="M0.0 -140.0 L43.5 -59.9 L133.1 -43.3 L70.4 22.9 L82.3 113.3 L0.0 74.0 L-82.3 113.3 L-70.4 22.9 L-133.1 -43.3 L-43.5 -59.9 Z" fill="none" stroke="#76B900" stroke-width="14" stroke-linejoin="round" opacity=".55" filter="url(#yc-lf-blur)"/>
+<path d="M0.0 -140.0 L43.5 -59.9 L133.1 -43.3 L70.4 22.9 L82.3 113.3 L0.0 74.0 L-82.3 113.3 L-70.4 22.9 L-133.1 -43.3 L-43.5 -59.9 Z" fill="rgba(5,6,7,.55)" stroke="#76B900" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="0.0" cy="-140.0" r="17" fill="#8BE234" opacity=".22"/><circle cx="0.0" cy="-140.0" r="9.5" fill="#C4F06E"/>
+<circle cx="133.1" cy="-43.3" r="17" fill="#8BE234" opacity=".22"/><circle cx="133.1" cy="-43.3" r="9.5" fill="#C4F06E"/>
+<circle cx="82.3" cy="113.3" r="17" fill="#8BE234" opacity=".22"/><circle cx="82.3" cy="113.3" r="9.5" fill="#C4F06E"/>
+<circle cx="-82.3" cy="113.3" r="17" fill="#8BE234" opacity=".22"/><circle cx="-82.3" cy="113.3" r="9.5" fill="#C4F06E"/>
+<circle cx="-133.1" cy="-43.3" r="17" fill="#8BE234" opacity=".22"/><circle cx="-133.1" cy="-43.3" r="9.5" fill="#C4F06E"/>
+</g></defs></svg>
+<svg class="yc-lf yc-lf-wide" viewBox="0 0 1000 622" role="img" aria-labelledby="yc-lf-title" xmlns="http://www.w3.org/2000/svg">
+<title id="yc-lf-title">LongAI: efficiently scaling AI to long horizons, across long-context LLMs, long-video understanding, long-video generation, long-memory robots and long reasoning.</title>
+<line class="yc-lf-leader" x1="500.0" y1="156.0" x2="500.0" y2="282.0"/><circle class="yc-lf-port" cx="500.0" cy="156.0" r="3"/>
+<line class="yc-lf-leader" x1="296.0" y1="332.0" x2="366.9" y2="378.7"/><circle class="yc-lf-port" cx="296.0" cy="332.0" r="3"/>
+<line class="yc-lf-leader" x1="296.0" y1="530.0" x2="417.7" y2="535.3"/><circle class="yc-lf-port" cx="296.0" cy="530.0" r="3"/>
+<line class="yc-lf-leader" x1="704.0" y1="332.0" x2="633.1" y2="378.7"/><circle class="yc-lf-port" cx="704.0" cy="332.0" r="3"/>
+<line class="yc-lf-leader" x1="704.0" y1="522.0" x2="582.3" y2="535.3"/><circle class="yc-lf-port" cx="704.0" cy="522.0" r="3"/>
+<use href="#yc-lf-mark" x="500" y="422"/>
+<text class="yc-lf-word" x="500" y="425" text-anchor="middle" font-size="42">LongAI</text>
+<text class="yc-lf-sub" x="500" y="586" text-anchor="middle">Efficiently scaling AI to long horizons</text>
+<rect class="yc-lf-box" x="130.0" y="12.0" width="740.0" height="144.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="150.0" y="26.0" width="46" height="46" rx="13" fill="#8B5CF6"/><rect class="yc-lf-tile" x="150.0" y="26.0" width="46" height="46" rx="13"/><g class="yc-lf-ico" transform="translate(155.52 31.52) scale(1.0925)"><rect x="3" y="10" width="20.500" height="17" rx="4.600" fill="url(#yc-ic-violet)"/><path d="M7.600 10h11.300a4.600 4.600 0 0 1 4.600 4.600v.9c-6.500-2-14-2-20.500 0v-.9A4.600 4.600 0 0 1 7.600 10z" fill="#fff" opacity=".18"/><path d="M10.700 14.500v8l6.900-4z" fill="#fff" stroke="#fff" stroke-width=".8" stroke-linejoin="round"/><path class="O" d="M24.400 1.400l1.700 4.500 4.500 1.700-4.500 1.700-1.700 4.500-1.700-4.500-4.500-1.700 4.500-1.700z" fill="url(#yc-ic-gold)"/><path d="M28.500 15.200l.8 2.100 2.100.8-2.100.8-.8 2.100-.8-2.100-2.100-.8 2.100-.8z" fill="#F9A8D4"/><circle cx="16.800" cy="4.800" r="1.150" fill="#67E8F9"/></g><text class="yc-lf-head" x="208.0" y="53.0">Long-video generation</text>
+<a href="https://nvlabs.github.io/LongLive/"><text x="154.0" y="100.0"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live</tspan></text></a><text class="yc-lf-venue" x="154.0" y="118.0">ICLR 2026</text><text class="yc-lf-fact" x="154.0" y="139.0">240 s video, 20.7 FPS</text>
+<a href="https://nvlabs.github.io/LongLive/LongLive2"><text x="332.0" y="100.0"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live 2.0</tspan></text></a><text class="yc-lf-venue" x="332.0" y="118.0">arXiv 2026</text><text class="yc-lf-fact" x="332.0" y="139.0">NVFP4, 45.7 FPS at 5B</text>
+<a href="https://nvlabs.github.io/LongLive/Agentic-LongLive/"><text x="510.0" y="100.0"><tspan class="yc-lf-name">Agentic </tspan><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live</tspan></text></a><text class="yc-lf-venue" x="510.0" y="118.0">arXiv 2026</text><text class="yc-lf-fact" x="510.0" y="139.0">Consistent for 14 min</text>
+<a href="https://nvlabs.github.io/LongLive/LongLive-Plug/"><text x="688.0" y="100.0"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live-Plug</tspan></text></a><text class="yc-lf-venue" x="688.0" y="118.0">ICLR 2027</text><text class="yc-lf-fact" x="688.0" y="139.0">Distill once, reuse</text>
+<rect class="yc-lf-box" x="8.0" y="270.0" width="288.0" height="124.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="284.0" width="46" height="46" rx="13" fill="#38BDF8"/><rect class="yc-lf-tile" x="24.0" y="284.0" width="46" height="46" rx="13"/><g class="yc-lf-ico" transform="translate(29.52 289.52) scale(1.0925)"><path d="M3.500 9.500V7a3.500 3.500 0 0 1 3.500-3.500h2.500M22.500 3.500H25A3.500 3.500 0 0 1 28.500 7v2.500M28.500 22.500V25a3.500 3.500 0 0 1-3.500 3.500h-2.500M9.500 28.500H7A3.500 3.500 0 0 1 3.500 25v-2.500" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.600 16c2.900-4.600 6.400-6.700 10.400-6.700s7.500 2.100 10.400 6.700c-2.900 4.600-6.400 6.700-10.400 6.700S8.500 20.600 5.600 16z" fill="url(#yc-ic-paper)"/><circle cx="16" cy="16" r="5.200" fill="url(#yc-ic-blue)"/><path d="M14.500 13.400v5.200l4.500-2.600z" fill="#fff"/><circle cx="19.600" cy="12.600" r="1" fill="#fff"/></g><text class="yc-lf-head" x="82.0" y="311.0">Long-video understanding</text>
+<text x="28.0" y="358.0"><a href="https://github.com/NVlabs/VILA/blob/main/longvila/README.md"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">VILA</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2025</tspan></text><text class="yc-lf-fact" x="28.0" y="379.0">2M-token training on 256 GPUs</text>
+<rect class="yc-lf-box" x="8.0" y="468.0" width="288.0" height="124.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="482.0" width="46" height="46" rx="13" fill="#F59E0B"/><rect class="yc-lf-tile" x="24.0" y="482.0" width="46" height="46" rx="13"/><g class="yc-lf-ico" transform="translate(29.52 487.52) scale(1.0925)"><rect x="12" y="3.500" width="17" height="12.500" rx="4" fill="url(#yc-ic-amber)"/><path class="O" d="M4 12a4 4 0 0 1 4-4h12.500a4 4 0 0 1 4 4v7.500a4 4 0 0 1-4 4H12l-4.600 4v-4.200A4 4 0 0 1 4 19.500z" fill="url(#yc-ic-paper)"/><g fill="none" stroke-width="2.300" stroke-linecap="round"><path d="M8.800 13.300h5.300" stroke="#3B82F6"/><path d="M17 13.300h3" stroke="#A855F7"/><path d="M8.800 17.700h3.300" stroke="#F97316"/><path d="M15 17.700h1.800" stroke="#10B981"/></g><rect x="19.200" y="15.700" width="1.700" height="4" rx=".5" fill="#0F172A"/></g><text class="yc-lf-head" x="82.0" y="509.0">Long-context LLMs</text>
+<text x="28.0" y="556.0"><a href="https://github.com/JIA-Lab-research/LongLoRA"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">LoRA</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2024 Oral</tspan></text><text class="yc-lf-fact" x="28.0" y="577.0">100k context on 8× A100 GPUs</text>
+<rect class="yc-lf-box" x="704.0" y="270.0" width="288.0" height="124.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="720.0" y="284.0" width="46" height="46" rx="13" fill="#2DD4BF"/><rect class="yc-lf-tile" x="720.0" y="284.0" width="46" height="46" rx="13"/><g class="yc-lf-ico" transform="translate(725.52 289.52) scale(1.0925)"><path d="M16 7.200V4.800" fill="none" stroke="#94A3B8" stroke-width="1.800" stroke-linecap="round"/><circle cx="16" cy="3.300" r="1.900" fill="#F87171"/><circle cx="15.400" cy="2.700" r=".55" fill="#fff" opacity=".85"/><rect x="2.500" y="11.300" width="2.600" height="5.600" rx="1.300" fill="#FB923C"/><rect x="26.900" y="11.300" width="2.600" height="5.600" rx="1.300" fill="#FB923C"/><rect x="14.300" y="21" width="3.400" height="3.600" fill="#94A3B8"/><path d="M8.200 29.200c.5-3.500 3.300-5.200 7.800-5.200s7.300 1.700 7.800 5.200z" fill="url(#yc-ic-teal)"/><rect x="6.300" y="6.800" width="19.400" height="14.900" rx="5.200" fill="url(#yc-ic-teal)"/><rect x="9" y="9.600" width="14" height="9.300" rx="3.400" fill="#0F172A"/><circle cx="12.800" cy="13.300" r="1.950" fill="#FDE047"/><circle cx="19.200" cy="13.300" r="1.950" fill="#FDE047"/><path d="M13.600 16.800h4.800" fill="none" stroke="#5EEAD4" stroke-width="1.300" stroke-linecap="round"/></g><text class="yc-lf-head" x="778.0" y="311.0">Long-memory robot</text>
+<text x="724.0" y="358.0"><a href="https://nvlabs.github.io/LongLive/Long-WAM/"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">-WAM</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2027</tspan></text><text class="yc-lf-fact" x="724.0" y="379.0">19.2 s context, 107 ms per action</text>
+<rect class="yc-lf-box" x="704.0" y="436.0" width="288.0" height="172.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="720.0" y="450.0" width="46" height="46" rx="13" fill="#F472B6"/><rect class="yc-lf-tile" x="720.0" y="450.0" width="46" height="46" rx="13"/><g class="yc-lf-ico" transform="translate(725.52 455.52) scale(1.0925)"><g transform="translate(-2.600 -.300) scale(1.450)"><path d="M12 5.200C11.200 3.900 9.400 3.400 8 4.300 6.300 4 4.900 5.400 5.200 7.100 3.600 7.900 3.200 10 4.300 11.400 3.300 12.800 3.800 14.900 5.500 15.500 5.400 17.500 7.400 18.900 9.200 18.100 10 19.300 11.600 19.400 12 18.200 12.400 19.400 14 19.300 14.800 18.100 16.600 18.900 18.600 17.500 18.500 15.500 20.200 14.900 20.700 12.800 19.700 11.400 20.800 10 20.400 7.900 18.800 7.100 19.100 5.400 17.700 4 16 4.300 14.600 3.400 12.800 3.900 12 5.200z" fill="url(#yc-ic-pink)" stroke="#9D174D" stroke-width="1.050" stroke-linejoin="round"/><path d="M12 5.200v13M8.600 8.300c-1.300.1-2.200 1.100-2.100 2.400M9.400 14.600c-1.200.2-2.300-.5-2.600-1.600M15.400 8.300c1.300.1 2.200 1.100 2.100 2.400M14.600 14.600c1.200.2 2.300-.5 2.600-1.600" fill="none" stroke="#9D174D" stroke-width="1.050" stroke-linecap="round"/></g><path class="O" d="M26.600 1.600l1.150 3.050 3.050 1.150-3.050 1.150-1.150 3.050-1.150-3.050-3.050-1.150 3.050-1.150z" fill="url(#yc-ic-gold)"/></g><text class="yc-lf-head" x="778.0" y="477.0">Long reasoning</text>
+<text x="724.0" y="524.0"><a href="https://github.com/NVlabs/Long-RL"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">-RL</tspan></a><tspan class="yc-lf-venue" dx="9">NeurIPS 2025</tspan></text><text class="yc-lf-fact" x="724.0" y="545.0">RL on hour-long videos</text>
+<text x="724.0" y="572.0"><a href="https://github.com/WeianMao/triattention"><tspan class="yc-lf-name">TriAttention</tspan></a><tspan class="yc-lf-venue" dx="9">ICML 2026</tspan></text><text class="yc-lf-fact" x="724.0" y="593.0">10.7× less KV cache memory</text>
+</svg>
+<svg class="yc-lf yc-lf-narrow" viewBox="0 0 360 1050" role="img" aria-label="LongAI: efficiently scaling AI to long horizons" xmlns="http://www.w3.org/2000/svg">
+<use href="#yc-lf-mark" transform="translate(180 112) scale(0.7)"/>
+<text class="yc-lf-word" x="180" y="114" text-anchor="middle" font-size="29">LongAI</text>
+<text class="yc-lf-sub yc-lf-sub-sm" x="180" y="224" text-anchor="middle">Efficiently scaling AI to long horizons</text>
+<rect class="yc-lf-box" x="12.0" y="246.0" width="336.0" height="112.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="258.0" width="40" height="40" rx="13" fill="#F59E0B"/><rect class="yc-lf-tile" x="24.0" y="258.0" width="40" height="40" rx="13"/><g class="yc-lf-ico" transform="translate(28.80 262.80) scale(0.9500)"><rect x="12" y="3.500" width="17" height="12.500" rx="4" fill="url(#yc-ic-amber)"/><path class="O" d="M4 12a4 4 0 0 1 4-4h12.500a4 4 0 0 1 4 4v7.500a4 4 0 0 1-4 4H12l-4.600 4v-4.200A4 4 0 0 1 4 19.500z" fill="url(#yc-ic-paper)"/><g fill="none" stroke-width="2.300" stroke-linecap="round"><path d="M8.800 13.300h5.300" stroke="#3B82F6"/><path d="M17 13.300h3" stroke="#A855F7"/><path d="M8.800 17.700h3.300" stroke="#F97316"/><path d="M15 17.700h1.800" stroke="#10B981"/></g><rect x="19.200" y="15.700" width="1.700" height="4" rx=".5" fill="#0F172A"/></g><text class="yc-lf-head" x="76.0" y="282.0">Long-context LLMs</text>
+<text x="30.0" y="324.0"><a href="https://github.com/JIA-Lab-research/LongLoRA"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">LoRA</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2024 Oral</tspan></text><text class="yc-lf-fact" x="30.0" y="345.0">100k context on 8× A100 GPUs</text>
+<rect class="yc-lf-box" x="12.0" y="368.0" width="336.0" height="112.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="380.0" width="40" height="40" rx="13" fill="#38BDF8"/><rect class="yc-lf-tile" x="24.0" y="380.0" width="40" height="40" rx="13"/><g class="yc-lf-ico" transform="translate(28.80 384.80) scale(0.9500)"><path d="M3.500 9.500V7a3.500 3.500 0 0 1 3.500-3.500h2.500M22.500 3.500H25A3.500 3.500 0 0 1 28.500 7v2.500M28.500 22.500V25a3.500 3.500 0 0 1-3.500 3.500h-2.500M9.500 28.500H7A3.500 3.500 0 0 1 3.500 25v-2.500" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.600 16c2.900-4.600 6.400-6.700 10.400-6.700s7.500 2.100 10.400 6.700c-2.900 4.600-6.400 6.700-10.400 6.700S8.500 20.600 5.600 16z" fill="url(#yc-ic-paper)"/><circle cx="16" cy="16" r="5.200" fill="url(#yc-ic-blue)"/><path d="M14.500 13.400v5.200l4.500-2.600z" fill="#fff"/><circle cx="19.600" cy="12.600" r="1" fill="#fff"/></g><text class="yc-lf-head" x="76.0" y="404.0">Long-video understanding</text>
+<text x="30.0" y="446.0"><a href="https://github.com/NVlabs/VILA/blob/main/longvila/README.md"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">VILA</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2025</tspan></text><text class="yc-lf-fact" x="30.0" y="467.0">2M-token training on 256 GPUs</text>
+<rect class="yc-lf-box" x="12.0" y="490.0" width="336.0" height="112.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="502.0" width="40" height="40" rx="13" fill="#2DD4BF"/><rect class="yc-lf-tile" x="24.0" y="502.0" width="40" height="40" rx="13"/><g class="yc-lf-ico" transform="translate(28.80 506.80) scale(0.9500)"><path d="M16 7.200V4.800" fill="none" stroke="#94A3B8" stroke-width="1.800" stroke-linecap="round"/><circle cx="16" cy="3.300" r="1.900" fill="#F87171"/><circle cx="15.400" cy="2.700" r=".55" fill="#fff" opacity=".85"/><rect x="2.500" y="11.300" width="2.600" height="5.600" rx="1.300" fill="#FB923C"/><rect x="26.900" y="11.300" width="2.600" height="5.600" rx="1.300" fill="#FB923C"/><rect x="14.300" y="21" width="3.400" height="3.600" fill="#94A3B8"/><path d="M8.200 29.200c.5-3.500 3.300-5.200 7.800-5.200s7.300 1.700 7.800 5.200z" fill="url(#yc-ic-teal)"/><rect x="6.300" y="6.800" width="19.400" height="14.900" rx="5.200" fill="url(#yc-ic-teal)"/><rect x="9" y="9.600" width="14" height="9.300" rx="3.400" fill="#0F172A"/><circle cx="12.800" cy="13.300" r="1.950" fill="#FDE047"/><circle cx="19.200" cy="13.300" r="1.950" fill="#FDE047"/><path d="M13.600 16.800h4.800" fill="none" stroke="#5EEAD4" stroke-width="1.300" stroke-linecap="round"/></g><text class="yc-lf-head" x="76.0" y="526.0">Long-memory robot</text>
+<text x="30.0" y="568.0"><a href="https://nvlabs.github.io/LongLive/Long-WAM/"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">-WAM</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2027</tspan></text><text class="yc-lf-fact" x="30.0" y="589.0">19.2 s context, 107 ms per action</text>
+<rect class="yc-lf-box" x="12.0" y="612.0" width="336.0" height="256.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="624.0" width="40" height="40" rx="13" fill="#8B5CF6"/><rect class="yc-lf-tile" x="24.0" y="624.0" width="40" height="40" rx="13"/><g class="yc-lf-ico" transform="translate(28.80 628.80) scale(0.9500)"><rect x="3" y="10" width="20.500" height="17" rx="4.600" fill="url(#yc-ic-violet)"/><path d="M7.600 10h11.300a4.600 4.600 0 0 1 4.600 4.600v.9c-6.500-2-14-2-20.500 0v-.9A4.600 4.600 0 0 1 7.600 10z" fill="#fff" opacity=".18"/><path d="M10.700 14.500v8l6.900-4z" fill="#fff" stroke="#fff" stroke-width=".8" stroke-linejoin="round"/><path class="O" d="M24.400 1.400l1.700 4.500 4.500 1.700-4.500 1.700-1.700 4.500-1.700-4.500-4.500-1.700 4.500-1.700z" fill="url(#yc-ic-gold)"/><path d="M28.500 15.200l.8 2.100 2.100.8-2.100.8-.8 2.100-.8-2.100-2.100-.8 2.100-.8z" fill="#F9A8D4"/><circle cx="16.800" cy="4.800" r="1.150" fill="#67E8F9"/></g><text class="yc-lf-head" x="76.0" y="648.0">Long-video generation</text>
+<text x="30.0" y="690.0"><a href="https://nvlabs.github.io/LongLive/"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2026</tspan></text><text class="yc-lf-fact" x="30.0" y="711.0">240 s video, 20.7 FPS</text>
+<text x="30.0" y="738.0"><a href="https://nvlabs.github.io/LongLive/LongLive2"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live 2.0</tspan></a><tspan class="yc-lf-venue" dx="9">arXiv 2026</tspan></text><text class="yc-lf-fact" x="30.0" y="759.0">NVFP4, 45.7 FPS at 5B</text>
+<text x="30.0" y="786.0"><a href="https://nvlabs.github.io/LongLive/Agentic-LongLive/"><tspan class="yc-lf-name">Agentic </tspan><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live</tspan></a><tspan class="yc-lf-venue" dx="9">arXiv 2026</tspan></text><text class="yc-lf-fact" x="30.0" y="807.0">Consistent for 14 min</text>
+<text x="30.0" y="834.0"><a href="https://nvlabs.github.io/LongLive/LongLive-Plug/"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">Live-Plug</tspan></a><tspan class="yc-lf-venue" dx="9">ICLR 2027</tspan></text><text class="yc-lf-fact" x="30.0" y="855.0">Distill once, reuse</text>
+<rect class="yc-lf-box" x="12.0" y="878.0" width="336.0" height="160.0" rx="14"/>
+<rect class="yc-lf-tile-glow" x="24.0" y="890.0" width="40" height="40" rx="13" fill="#F472B6"/><rect class="yc-lf-tile" x="24.0" y="890.0" width="40" height="40" rx="13"/><g class="yc-lf-ico" transform="translate(28.80 894.80) scale(0.9500)"><g transform="translate(-2.600 -.300) scale(1.450)"><path d="M12 5.200C11.200 3.900 9.400 3.400 8 4.300 6.300 4 4.900 5.400 5.200 7.100 3.600 7.900 3.200 10 4.300 11.400 3.300 12.800 3.800 14.900 5.500 15.500 5.400 17.500 7.400 18.900 9.200 18.100 10 19.300 11.600 19.400 12 18.200 12.400 19.400 14 19.300 14.800 18.100 16.600 18.900 18.600 17.500 18.500 15.500 20.200 14.900 20.700 12.800 19.700 11.400 20.800 10 20.400 7.900 18.800 7.100 19.100 5.400 17.700 4 16 4.300 14.600 3.400 12.800 3.900 12 5.200z" fill="url(#yc-ic-pink)" stroke="#9D174D" stroke-width="1.050" stroke-linejoin="round"/><path d="M12 5.200v13M8.600 8.300c-1.300.1-2.200 1.100-2.100 2.400M9.400 14.600c-1.200.2-2.300-.5-2.600-1.600M15.400 8.300c1.300.1 2.200 1.100 2.100 2.400M14.600 14.600c1.200.2 2.300-.5 2.600-1.600" fill="none" stroke="#9D174D" stroke-width="1.050" stroke-linecap="round"/></g><path class="O" d="M26.600 1.600l1.150 3.050 3.050 1.150-3.050 1.150-1.150 3.050-1.150-3.050-3.050-1.150 3.050-1.150z" fill="url(#yc-ic-gold)"/></g><text class="yc-lf-head" x="76.0" y="914.0">Long reasoning</text>
+<text x="30.0" y="956.0"><a href="https://github.com/NVlabs/Long-RL"><tspan class="yc-lf-name yc-lf-long">Long</tspan><tspan class="yc-lf-name">-RL</tspan></a><tspan class="yc-lf-venue" dx="9">NeurIPS 2025</tspan></text><text class="yc-lf-fact" x="30.0" y="977.0">RL on hour-long videos</text>
+<text x="30.0" y="1004.0"><a href="https://github.com/WeianMao/triattention"><tspan class="yc-lf-name">TriAttention</tspan></a><tspan class="yc-lf-venue" dx="9">ICML 2026</tspan></text><text class="yc-lf-fact" x="30.0" y="1025.0">10.7× less KV cache memory</text>
+</svg>
+</figure>
+</section>
 
-<ul class="yc-nv-list">
-  <li>My work spans <strong>long-video generation systems</strong>, <strong>long reasoning acceleration inference systems</strong>, <strong>long-video reinforcement learning systems</strong>, <strong>long-video understanding training systems</strong>, and <strong>long-context large language models</strong>.</li>
-  <li>Recent systems include <strong>LongLive-2.0</strong> for FP4 long-video generation infrastructure, <strong>TriAttention</strong> for long-reasoning inference acceleration across vLLM/SGLang/TensorRT/OpenClaw, <strong>Long-RL/MR-SP</strong> for hour-level long-video RL, <strong>LongVILA/MM-SP</strong> for 2M-token VLM training.</li>
-  <li>If you are interested in Long AI Systems and collaboration, please feel free to contact me via <a href="mailto:chenyukang2020@gmail.com">Email</a>.</li>
-</ul>
+<section id="nanolize" class="yc-nv-section">
+<h2 class="yc-nv-section-title">nanolize</h2>
 
-<h2 id="blogs" class="yc-nv-section-title">✍️ Blogs</h2>
-
-<div class="yc-nv-card yc-nv-blog-card">
-  <span class="yc-nv-tag">Research Blog</span>
-  <h3><a href="https://research.nvidia.com/labs/eai/blogs/pushing-intelligence-to-4-bit/">Pushing Intelligence to 4-bit</a></h3>
-  <p class="yc-nv-blog-meta">How 4-bit quantization becomes practical across training and inference, in LLMs, KV cache, FP4 attention, and video generation.</p>
-</div>
-
-<div class="yc-nv-card yc-nv-blog-card">
-  <span class="yc-nv-tag">Research Blog</span>
-  <h3><a href="https://research.nvidia.com/labs/eai/blogs/kv-cache-compression-and-its-infra-problems/">KV Cache Compression and Its Infra Problems</a></h3>
-  <p class="yc-nv-blog-meta">An infra view of KV compression: why attention-score methods collide with FlashAttention and paged attention, and how TriAttention resolves both.</p>
-</div>
-
-<div class="yc-nv-card yc-nv-blog-card">
-  <span class="yc-nv-tag">Research Blog</span>
-  <h3><a href="https://research.nvidia.com/labs/eai/blogs/scaling-video-training-with-parallelism/">Scaling Video Training with Parallelism</a></h3>
-  <p class="yc-nv-blog-meta">A practical view of sequence parallelism for long-video training, covering MM-SP, Balanced SP, and objective-aware temporal sharding.</p>
-</div>
-
-<div class="yc-nv-card yc-nv-blog-card">
-  <span class="yc-nv-tag">Research Blog</span>
-  <h3><a href="https://research.nvidia.com/labs/eai/blogs/video-gen-is-an-infra-problem/">Why Video Gen Is an Infra Problem</a></h3>
-  <p class="yc-nv-blog-meta">A systems-oriented perspective on long video generation infrastructure, efficiency, and deployment.</p>
-</div>
-
-<h2 id="representative-systems-and-algorithms" class="yc-nv-section-title">🚀 Representative Systems & Algorithms</h2>
+<figure class="yc-nv-figure">
+  <img src="images/nanolize-hero.webp" width="1280" height="460" loading="lazy" alt="nanolize Code with Agents. Start nano: write nano code from the start with nano-skill. Stay nano: rewrite any repo into a nano one with nanolize."/>
+</figure>
 
 <div class="yc-nv-grid">
   <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long-video Generation System</span>
-    <h3><a href="https://github.com/NVlabs/LongLive">LongLive-2.0 / LongLive</a></h3>
-    <p>FP4/NVFP4 long-video generation infrastructure with Balanced SP, teacher-forcing layout co-design, W4A4 inference, KV cache compression, parallel dequantization, and asynchronous streaming VAE decoding.</p>
+    <span class="yc-nv-tag">Start nano</span>
+    <h3>nano-skill</h3>
+    <p>An always-on skill that keeps agent-written code lean from the first pass, for general software and for Code2Video (GLSL, Three.js, Blender, C++).</p>
   </div>
   <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long Reasoning Acceleration Inference System</span>
-    <h3><a href="https://github.com/WeianMao/triattention">TriAttention</a></h3>
-    <p>Training-free KV cache compression for long reasoning, integrated with vLLM, SGLang, TensorRT deployment path, LongLive KV-compressed video generation, and OpenClaw custom-provider deployment.</p>
-  </div>
-  <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long-video Reinforcement Learning System</span>
-    <h3><a href="https://github.com/NVlabs/Long-RL">Long-RL / MR-SP</a></h3>
-    <p>A full-stack long-video RL system combining LongVideo-Reason, CoT-SFT/RL, sequence parallelism, vLLM-based rollout/prefill, and cached video embeddings for hour-level video reasoning.</p>
-  </div>
-  <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long-video Understanding Training System</span>
-    <h3><a href="https://github.com/NVlabs/VILA/blob/main/longvila/README.md">LongVILA / MM-SP</a></h3>
-    <p>Algorithm-system co-design for long-video VLMs, enabling 2M-token context training on 256 GPUs without gradient checkpointing through Multi-Modal Sequence Parallelism.</p>
-  </div>
-  <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long-context Large Language Model</span>
-    <h3><a href="https://github.com/JIA-Lab-research/LongLoRA">LongLoRA</a></h3>
-    <p>Efficient long-context fine-tuning via shifted sparse attention and improved LoRA, extending Llama2-7B to 100k context and Llama2-70B to 32k context on a single 8x A100 machine.</p>
-  </div>
-  <div class="yc-nv-card">
-    <span class="yc-nv-tag">Long-range Autonomous Driving Perception</span>
-    <h3><a href="https://github.com/dvlab-research/VoxelNeXt">VoxelNeXt</a></h3>
-    <p>Fully sparse VoxelNet for 3D object detection and tracking; extends perception range by 4x without inference overhead and ranked 1st on nuScenes LiDAR 3D detection and tracking leaderboards.</p>
+    <span class="yc-nv-tag">Stay nano</span>
+    <h3>nanolize</h3>
+    <p>Rewrites an existing repository into a compact nano repo while every behavior you select is kept and checked. On detectron2: 576k to 369k tokens, with 222 of 222 behavior checks passing.</p>
   </div>
 </div>
 
-<h2 id="background" class="yc-nv-section-title">🎓 Background</h2>
-
-<div class="yc-nv-background">
-  <div class="yc-nv-mini"><strong>NVIDIA Research</strong><span>Research Scientist, Efficient AI / Long AI Systems, Sep 2024 - Present</span></div>
-  <div class="yc-nv-mini"><strong>The Chinese University of Hong Kong</strong><span>Ph.D., Computer Science, Aug 2020 - Jul 2024</span></div>
-</div>
-
-<p align="center">
-  <img class="yc-longai-img" src="https://github.com/yukang2017/yukang2017.github.io/raw/main/images/LongAI.png" width="100%" alt="Long AI Systems"/>
+<p class="yc-nv-links">
+  <a class="yc-nv-btn" href="https://nvlabs.github.io/nanolize/">Project page</a>
+  <a class="yc-nv-btn" href="https://github.com/NVlabs/nanolize">Code</a>
+  <a class="yc-nv-btn" href="https://arxiv.org/abs/2612.10354">Tech report</a>
+  <a class="yc-nv-btn" href="https://nanolize.github.io/nanolize-code2video-page">Code2Video</a>
 </p>
+</section>
 
-<h2 id="news" class="yc-nv-section-title">🔥 News</h2>
+<section id="impacts" class="yc-nv-section">
+<h2 class="yc-nv-section-title">Impacts</h2>
 
-<ul class="yc-nv-timeline-list">
-  <li><span class="yc-nv-date">2026.04</span><span class="yc-nv-news-label">Paper</span> <strong><a href="https://github.com/WeianMao/triattention">TriAttention</a></strong> is accepted by <strong>ICML'26</strong>!</li>
-  <li><span class="yc-nv-date">2026.01</span><span class="yc-nv-news-label">Paper</span> <strong><a href="https://github.com/NVlabs/LongLive">LongLive</a></strong> and <strong><a href="https://github.com/NVlabs/QeRL">QeRL</a></strong> are accepted by <strong>ICLR'26</strong>!</li>
-  <li><span class="yc-nv-date">2025.09</span><span class="yc-nv-news-label">Paper</span> <strong><a href="https://github.com/NVlabs/Long-RL">Long-RL</a></strong> is accepted by <strong>NeurIPS'25</strong>!</li>
-  <li><span class="yc-nv-date">2025.01</span><span class="yc-nv-news-label">Paper</span> <strong><a href="https://arxiv.org/pdf/2408.10188">LongVILA</a></strong> is accepted by <strong>ICLR'25</strong>!</li>
-  <li><span class="yc-nv-date">2024.09</span><span class="yc-nv-news-label">Oral</span> <strong><a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/31f119089f702e48ecfd138c1bc82c4a-Paper-Conference.pdf">RL-GPT</a></strong> is accepted by <strong>NeurIPS'24</strong> as <strong>Oral</strong>!</li>
-  <li><span class="yc-nv-date">2024.02</span><span class="yc-nv-news-label">Oral</span> <strong><a href="https://github.com/dvlab-research/LISA">LISA</a></strong> is accepted by <strong>CVPR'24</strong> as <strong>Oral</strong>!</li>
-  <li><span class="yc-nv-date">2024.01</span><span class="yc-nv-news-label">Oral</span> <strong><a href="https://github.com/dvlab-research/LongLoRA">LongLoRA</a></strong> is accepted by <strong>ICLR'24</strong> as <strong>Oral</strong>!</li>
-  <li><span class="yc-nv-date">2023.04</span><span class="yc-nv-news-label">Release</span> <strong><a href="https://github.com/dvlab-research/3D-Box-Segment-Anything">3D-Box-Segment-Anything</a></strong> is released, combining <strong><a href="https://github.com/dvlab-research/VoxelNeXt">VoxelNeXt</a></strong> and <strong><a href="https://arxiv.org/abs/2304.02643">SAM</a></strong>.</li>
-  <li><span class="yc-nv-date">2023.04</span><span class="yc-nv-news-label">Paper</span> <strong><a href="https://github.com/dvlab-research/VoxelNeXt">VoxelNeXt</a></strong> is accepted by <strong>CVPR'23</strong>!</li>
-  <li><span class="yc-nv-date">2022.03</span><span class="yc-nv-news-label">Oral</span> <strong><a href="https://github.com/dvlab-research/FocalsConv">Focal Sparse Conv</a></strong> is accepted by <strong>CVPR'22</strong> as <strong>Oral</strong>!</li>
-  <li><span class="yc-nv-date">2022.03</span><span class="yc-nv-news-label">Journal</span> <strong><a href="https://ieeexplore.ieee.org/document/9756374">Scale-aware AutoAug</a></strong> is accepted by <strong>T-PAMI</strong>!</li>
+<dl class="yc-nv-impacts">
+  <div>
+    <dt>GitHub stars</dt>
+    <dd class="yc-nv-starline"><a class="yc-nv-ghb" href="https://github.com/NVlabs/nanolize" aria-label="nanolize on GitHub"><span class="yc-nv-ghb-n">nanolize</span><span class="yc-nv-ghb-t"><i aria-hidden="true">★</i><b data-gh-stars="NVlabs/nanolize">1.6k</b></span></a><a class="yc-nv-ghb" href="https://github.com/NVlabs/LongLive" aria-label="LongLive on GitHub"><span class="yc-nv-ghb-n">LongLive</span><span class="yc-nv-ghb-t"><i aria-hidden="true">★</i><b data-gh-stars="NVlabs/LongLive">3k</b></span></a><a class="yc-nv-ghb" href="https://github.com/NVlabs/VILA" aria-label="LongVILA on GitHub"><span class="yc-nv-ghb-n">LongVILA</span><span class="yc-nv-ghb-t"><i aria-hidden="true">★</i><b data-gh-stars="NVlabs/VILA">3.9k</b></span></a><a class="yc-nv-ghb" href="https://github.com/JIA-Lab-research/LongLoRA" aria-label="LongLoRA on GitHub"><span class="yc-nv-ghb-n">LongLoRA</span><span class="yc-nv-ghb-t"><i aria-hidden="true">★</i><b data-gh-stars="JIA-Lab-research/LongLoRA">2.7k</b></span></a></dd>
+  </div>
+  <div>
+    <dt>Community</dt>
+    <dd>
+      <ul class="yc-nv-flow">
+        <li><strong>Long-WAM</strong><i aria-hidden="true">→</i><a href="https://github.com/huggingface/lerobot/tree/main/src/lerobot/policies/longwam">Hugging Face LeRobot</a></li>
+        <li><strong>LongLive-Plug</strong><i aria-hidden="true">→</i><a href="https://github.com/NVlabs/LongLive/issues/105">ComfyUI</a></li>
+        <li><strong>TriAttention</strong><i aria-hidden="true">→</i><a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/examples/kv_cache_compression/triattention.md">TensorRT-LLM</a></li>
+        <li><strong>LongLive 2.0 (Model)</strong><i aria-hidden="true">→</i><a href="https://docs.sglang.io/cookbook/diffusion/intro#video">SGLang-Diffusion</a></li>
+        <li><strong>LongLive 2.0 (NVFP4 kernels)</strong><i aria-hidden="true">→</i><a href="https://github.com/nvidia-cosmos/cosmos-dependencies/pull/59">Cosmos</a></li>
+      </ul>
+    </dd>
+  </div>
+</dl>
+</section>
+
+<section id="team" class="yc-nv-section">
+<h2 class="yc-nv-section-title">Team</h2>
+
+<p class="yc-nv-lead">The people behind LongAI and nanolize.</p>
+
+<ul class="yc-nv-team">
+  <li><a href="https://andysonys.github.io"><img src="images/team/shuai-yang.webp" width="44" height="44" alt=""><span>Shuai Yang</span></a></li>
+  <li><a href="https://aaron-weihuang.com"><img src="images/team/wei-huang.webp" width="44" height="44" alt=""><span>Wei Huang</span></a></li>
+  <li><a href="https://weianmao.github.io"><img src="images/team/weian-mao.webp" width="44" height="44" alt=""><span>Weian Mao</span></a></li>
+  <li><a href="https://scholar.google.com/citations?user=wYXhPFQAAAAJ&amp;hl=zh-CN"><img src="images/team/yi-ge.webp" width="44" height="44" alt=""><span>Yi Ge</span></a></li>
+  <li><a href="https://baihuadada.github.io"><img src="images/team/bohan-zhang.webp" width="44" height="44" alt=""><span>Bohan Zhang</span></a></li>
+  <li><a href="https://wileewang.github.io"><img src="images/team/luozhou-wang.webp" width="44" height="44" alt=""><span>Luozhou Wang</span></a></li>
 </ul>
+</section>
 
-<div class="yc-nv-section-head">
-  <h2 id="publications" class="yc-nv-section-title">📝 Representative Publications</h2>
-  <a class="yc-nv-section-link" href="https://scholar.google.com/citations?user=6p0ygKUAAAAJ">Full List</a>
+<section id="background" class="yc-nv-section">
+<h2 class="yc-nv-section-title is-minor">Background</h2>
+
+<div class="yc-nv-grid">
+  <div class="yc-nv-card yc-nv-org"><span class="yc-nv-org-logo"><img src="images/logo-nvidia.svg" width="48" height="32" alt="NVIDIA logo"></span><div><strong>NVIDIA Research</strong><p>Senior Research Scientist, Efficient AI / LongAI, Sep 2024 - Present</p></div></div>
+  <div class="yc-nv-card yc-nv-org"><span class="yc-nv-org-logo"><img src="images/logo-cuhk.svg" width="41" height="48" alt="The Chinese University of Hong Kong emblem"></span><div><strong>The Chinese University of Hong Kong</strong><p>Ph.D., Computer Science, Aug 2020 - Jul 2024</p></div></div>
 </div>
+</section>
 
-<div class="yc-nv-publication-stack">
+<section id="blogs" class="yc-nv-section">
+<h2 class="yc-nv-section-title is-minor">Blogs</h2>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2026</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/LongLive2.0-logo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**LongLive 2.0: An NVFP4 Parallel Infrastructure for Long Video Generation**](https://arxiv.org/abs/2509.22622) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2605.18739"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/NVlabs/LongLive"> <strong>[Code]</strong></a>
-    <a href="https://nvlabs.github.io/LongLive/LongLive2"> <strong>[Demo]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> We present LongLive-2.0, an NVFP4-based parallel infrastructure throughout the full training and inference workflow of long video generation, addressing speed and memory bottlenecks. For training, we introduce sequence-parallel autoregressive (AR) training, instantiated as Balanced SP, which co-designs the efficient teacher-forcing layout with SP execution by pairing clean-history and noisy-target temporal chunks on each rank, enabling a natural teacher-forcing mask with SP-aware chunked VAE encoding. Combined with NVFP4 precision, it reduces GPU memory cost and accelerates GEMM computation during training, the proportion of which increases as video length grows. Moreover, we show that a high-quality infrastructure and dataset enable a remarkably clean training pipeline. Unlike existing Self-Forcing series methods that rely on ODE initialization and subsequent distribution matching distillation (DMD), LongLive-2.0 directly tunes a diffusion model into a long, multi-shot, interactive auto-regressive (AR) diffusion model. It can be further converted to real-time generation (4 to 2 denoising steps) with standalone LoRA weights. For inference on Blackwell GPUs, we enable W4A4 NVFP4 inference, quantize KV cache into NVFP4 for memory savings, and boost end-to-end throughput with asynchronous streaming VAE decoding. On non-Blackwell GPU architectures, we deploy SP inference to match the speed on Blackwell GPUs, while the quantized KV cache can lower inter-GPU communication of SP. Experiments show up to 2.15x speedup in training, and 1.84x in inference. LongLive-2.0-5B achieves 45.7 FPS inference while attaining strong performance on benchmarks. To our knowledge, LongLive-2.0 is the first NVFP4 training and inference system for long video generation. </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/NVlabs/LongLive" target="_blank" rel="noopener noreferrer" data-gh-repo="NVlabs/LongLive" aria-label="GitHub stars for NVlabs/LongLive" title="GitHub stars for NVlabs/LongLive"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
+<div class="yc-nv-grid">
+  <div class="yc-nv-card">
+    <h3><a href="https://research.nvidia.com/labs/eai/blogs/pushing-intelligence-to-4-bit/">Pushing Intelligence to 4-bit</a></h3>
+    <p>How 4-bit quantization becomes practical across training and inference, in LLMs, KV cache, FP4 attention, and video generation.</p>
+  </div>
+  <div class="yc-nv-card">
+    <h3><a href="https://research.nvidia.com/labs/eai/blogs/kv-cache-compression-and-its-infra-problems/">KV Cache Compression and Its Infra Problems</a></h3>
+    <p>Why attention-score methods collide with FlashAttention and paged attention, and how TriAttention resolves both.</p>
+  </div>
+  <div class="yc-nv-card">
+    <h3><a href="https://research.nvidia.com/labs/eai/blogs/scaling-video-training-with-parallelism/">Scaling Video Training with Parallelism</a></h3>
+    <p>A practical view of sequence parallelism for long-video training, covering MM-SP, Balanced SP, and objective-aware temporal sharding.</p>
+  </div>
+  <div class="yc-nv-card">
+    <h3><a href="https://research.nvidia.com/labs/eai/blogs/video-gen-is-an-infra-problem/">Why Video Gen Is an Infra Problem</a></h3>
+    <p>A systems-oriented perspective on long video generation infrastructure, efficiency, and deployment.</p>
+  </div>
 </div>
+</section>
 
-**Yukang Chen** *, Luozhou Wang*, Wei Huang*, Shuai Yang*, Bohan Zhang, Yicheng Xiao, Ruihang Chu, Weian Mao, Qixin Hu, Shaoteng Liu, Yuyang Zhao, Huizi Mao, Ying-Cong Chen, Enze Xie, Xiaojuan Qi, Song Han
+<p class="yc-nv-footer">© Yukang Chen, Boston, MA</p>
 
-- **The first open-source FP4 Infra for Long Video Gen**.
-- **Real-time Inference** - 45.7 FPS on 5B model.
-- **Support real-video training, few-step distillation, multi-shot, sequence-parallel, NVFP4 KV cache, and async VAE decoding**. 
-
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/longlive_1.0_demo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**LongLive: Real-time Interactive Long Video Generation**](https://arxiv.org/abs/2509.22622) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2509.22622"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/NVlabs/LongLive"> <strong>[Code]</strong></a>
-    <a href="https://nvlabs.github.io/LongLive/"> <strong>[Demo]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> We present LongLive, a frame-level autoregressive (AR) framework for real-time and interactive long video generation. Long video generation presents challenges in both efficiency and quality. Diffusion and Diffusion-Forcing models can produce high-quality videos but suffer from low efficiency due to bidirectional attention. Causal attention AR models support KV caching for faster inference, but often degrade in quality on long videos due to memory challenges during long-video training. In addition, beyond static prompt-based generation, interactive capabilities, such as streaming prompt inputs, are critical for dynamic content creation, enabling users to guide narratives in real time. This interactive requirement significantly increases complexity, especially in ensuring visual consistency and semantic coherence during prompt transitions. To address these challenges, LongLive adopts a causal, frame-level AR design that integrates a KV-recache mechanism that refreshes cached states with new prompts for smooth, adherent switches; streaming long tuning to enable long video training and to align training and inference (train-long-test-long); and short window attention paired with a frame-level attention sink, shorten as frame sink, preserving long-range consistency while enabling faster generation. With these key designs, LongLive fine-tunes a 1.3B-parameter short-clip model to minute-long generation in just 32 GPU-days. At inference, LongLive sustains 20.7 FPS on a single NVIDIA H100, achieves strong performance on VBench in both short and long videos. LongLive supports up to 240-second videos on a single H100 GPU. LongLive further supports INT8-quantized inference with only marginal quality loss. </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/NVlabs/LongLive" target="_blank" rel="noopener noreferrer" data-gh-repo="NVlabs/LongLive" aria-label="GitHub stars for NVlabs/LongLive" title="GitHub stars for NVlabs/LongLive"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
-</div>
-
-Shuai Yang, Wei Huang, Ruihang Chu, Yicheng Xiao, Yuyang Zhao, Xianbang Wang, Muyang Li, Enze Xie, Yingcong Chen, Yao Lu, Song Han, **Yukang Chen**
-
-- **Real-time Inference** - **20.7 FPS** generation on a single H100 GPU.
-- **Long Video Gen** - Up to **240-second** generation with interactive prompts. 
-- **Efficient Fine-tuning** - Extend Wan to minute-long in 32 H100 GPU-days.
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/OpenClaw_demo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**TriAttention: Efficient Long Reasoning with Trigonometric KV Compression**](https://arxiv.org/abs/2510.11696) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2604.04921"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/WeianMao/triattention"> <strong>[Code]</strong></a>
-    <a href="https://weianmao.github.io/tri-attention-project-page/#demo"> <strong>[Demo]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> Extended reasoning in large language models (LLMs) creates severe KV cache memory bottlenecks. Leading KV cache compression methods estimate KV importance using attention scores from recent post-RoPE queries. However, queries rotate with position during RoPE, making representative queries very few, leading to poor top-key selection and unstable reasoning. To avoid this issue, we turn to the pre-RoPE space, where we observe that Q and K vectors are highly concentrated around fixed non-zero centers and remain stable across positions -- Q/K concentration. We show that this concentration causes queries to preferentially attend to keys at specific distances (e.g., nearest keys), with the centers determining which distances are preferred via a trigonometric series. Based on this, we propose TriAttention to estimate key importance by leveraging these centers. Via the trigonometric series, we use the distance preference characterized by these centers to score keys according to their positions, and also leverage Q/K norms as an additional signal for importance estimation. On AIME25 with 32K-token generation, TriAttention matches Full Attention reasoning accuracy while achieving 2.5x higher throughput or 10.7x KV memory reduction, whereas leading baselines achieve only about half the accuracy at the same efficiency. TriAttention enables OpenClaw deployment on a single consumer GPU, where long context would otherwise cause out-of-memory with Full Attention. </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/WeianMao/triattention" target="_blank" rel="noopener noreferrer" data-gh-repo="WeianMao/triattention" aria-label="GitHub stars for WeianMao/triattention" title="GitHub stars for WeianMao/triattention"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
-</div>
-
-Weian Mao, Xi Lin, Wei Huang, Yuxin Xie, Tianfu Fu, Bohan Zhuang, Song Han, **Yukang Chen**
-
-- **High Efficiency** - 2.5x higher FPS and 10.7x KV memory reduction in LLMs.
-- **OpenClaw** - 32B LLM on a 24GB GPU. 
-- **Long Video Gen** - Reducing 50% KV Cache in AR Long Video Generation.
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/long-rl_demo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**Long-RL: Scaling RL to Long Sequences**](https://arxiv.org/abs/2507.07966) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2507.07966"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/NVlabs/Long-RL"> <strong>[Code]</strong></a>
-    <a href="https://www.youtube.com/watch?v=ykbblK2jiEg"> <strong>[Demo]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> We introduce a full-stack framework that scales up reasoning in vision-language models (VLMs) to long videos, leveraging reinforcement learning. We address the unique challenges of long video reasoning by integrating three critical components: (1) a large-scale dataset, LongVideo-Reason, comprising 104K long video QA pairs with high-quality reasoning annotations across diverse domains such as sports, games, and vlogs; (2) a two-stage training pipeline that extends VLMs with chain-of-thought supervised fine-tuning (CoT-SFT) and reinforcement learning (RL); and (3) a training infrastructure for long video RL, named Multi-modal Reinforcement Sequence Parallelism (MR-SP), which incorporates sequence parallelism and a vLLM-based engine tailored for long video, using cached video embeddings for efficient rollout and prefilling. In our experiments, LongVILA-R1-7B achieves strong performance on video benchmarks, reaching 65.1% and 71.1% accuracy on VideoMME without and with subtitles, respectively, and consistently outperforming LongVILA-7B across multiple benchmarks. Moreover, LongVILA-R1-7B supports processing up to 8,192 video frames per video, and configurable FPS settings. Notably, our MR-SP system achieves up to 2.1x speedup on long video RL training. In addition, we release our training system for public availability that supports RL training on various modalities (video, text, and audio), various models (VILA and Qwen series), and even image and video generation models. On a single A100 node (8 GPUs), it supports RL training on hour-long videos (e.g., 3,600 frames). </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/NVlabs/Long-RL" target="_blank" rel="noopener noreferrer" data-gh-repo="NVlabs/Long-RL" aria-label="GitHub stars for NVlabs/Long-RL" title="GitHub stars for NVlabs/Long-RL"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
-</div>
-
-**Yukang Chen**, Wei Huang, Baifeng Shi, Qinghao Hu, Hanrong Ye, Ligeng Zhu, Zhijian Liu, Pavlo Molchanov, Jan Kautz, Xiaojuan Qi, Sifei Liu, Hongxu Yin, Yao Lu, Song Han
-
-- **MR-SP System** - RL on hour-long videos (3,600 frames), up to **2.1x** speedup. 
-- **LongVILA-R1-7B** - **8,192 frames**/video and **71.1%** on VideoMME with sub.
-- **LongVideo-Reason Dataset** - **104K** long-video QA-reasoning pairs.
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/longvila-logo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**LongVILA: Scaling Long-Context Visual Language Models for Long Videos**](https://arxiv.org/abs/2408.10188) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2408.10188"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/NVlabs/VILA/tree/main/longvila"> <strong>[Code]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> Long-context capability is critical for multi-modal foundation models, especially for long video understanding. We introduce LongVILA, a full-stack solution for long-context visual-language models by co-designing the algorithm and system. For model training, we upgrade existing VLMs to support long video understanding by incorporating two additional stages, i.e., long context extension and long video supervised fine-tuning. However, training on long video is computationally and memory intensive. We introduce the long-context Multi-Modal Sequence Parallelism (MM-SP) system that efficiently parallelizes long video training and inference, enabling 2M context length training on 256 GPUs without any gradient checkpointing. LongVILA efficiently extends the number of video frames of VILA from 8 to 2048, achieving 99.8% accuracy in 6,000-frame (more than 1 million tokens) video needle-in-a-haystack. LongVILA-7B demonstrates strong accuracy on 9 popular video benchmarks, e.g., 65.1% VideoMME with subtitle. Besides, MM-SP is 2.1x - 5.7x faster than ring style sequence parallelism and 1.1x - 1.4x faster than Megatron with a hybrid context and tensor parallelism. Moreover, it seamlessly integrates with Hugging Face Transformers. </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/NVlabs/VILA" target="_blank" rel="noopener noreferrer" data-gh-repo="NVlabs/VILA" aria-label="GitHub stars for NVlabs/VILA" title="GitHub stars for NVlabs/VILA"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
-</div>
-
-**Yukang Chen**, Fuzhao Xue, Dacheng Li, Qinghao Hu, Ligeng Zhu, Xiuyu Li, Yunhao Fang, Haotian Tang, Shang Yang, Zhijian Liu, Ethan He, Hongxu Yin, Pavlo Molchanov, Jan Kautz, Linxi Fan, Yuke Zhu, Yao Lu, Song Han
-
-- **MM-SP System** - **2M-tokens** training on 256 GPUs, **1.4x** faster than Megatron. 
-- **LongVILA-7B** - **99.8%** on 6,000-frame (>1M tokens) needle-in-a-haystack.
-- **LongVILA-SFT Dataset** - **54K** high-quality long video QA pairs.
-
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2024 Oral</div><img src='https://github.com/yukang2017/yukang2017.github.io/raw/main/images/longlora-logo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models**](https://arxiv.org/abs/2309.12307) 
-<div style="display: inline">
-    <a href="https://arxiv.org/abs/2309.12307"> <strong>[Paper]</strong></a>
-    <a href="https://github.com/dvlab-research/LongLoRA"> <strong>[Code]</strong></a>
-    <a class="fakelink" onclick="$(this).siblings('.abstract').slideToggle()" ><strong>[Abstract]</strong></a>
-    <div class="abstract"  style="overflow: hidden; display: none;">  
-        <p> We present LongLoRA, an efficient fine-tuning approach that extends the context sizes of pre-trained large language models (LLMs), with limited computation cost. Typically, training LLMs with long context sizes is computationally expensive, requiring extensive training hours and GPU resources. For example, training on the context length of 8192 needs 16x computational costs in self-attention layers as that of 2048. In this paper, we speed up the context extension of LLMs in two aspects. On the one hand, although dense global attention is needed during inference, fine-tuning the model can be effectively and efficiently done by sparse local attention. The proposed shifted sparse attention effectively enables context extension, leading to non-trivial computation saving with similar performance to fine-tuning with vanilla attention. Particularly, it can be implemented with only two lines of code in training, while being optional in inference. On the other hand, we revisit the parameter-efficient fine-tuning regime for context expansion. Notably, we find that LoRA for context extension works well under the premise of trainable embedding and normalization. LongLoRA combines this improved LoRA with S^2-Attn. LongLoRA demonstrates strong empirical results on various tasks on Llama2 models from 7B/13B to 70B. LongLoRA extends Llama2 7B from 4k context to 100k, or Llama2 70B to 32k on a single 8x A100 machine. LongLoRA extends models' context while retaining their original architectures, and is compatible with most existing techniques, like Flash-Attention2. In addition, we further conduct supervised fine-tuning with LongLoRA and our long instruction-following LongAlpaca dataset. </p>
-    </div>
-<a class="yc-gh-star-badge" href="https://github.com/dvlab-research/LongLoRA" target="_blank" rel="noopener noreferrer" data-gh-repo="dvlab-research/LongLoRA" aria-label="GitHub stars for dvlab-research/LongLoRA" title="GitHub stars for dvlab-research/LongLoRA"><span class="yc-gh-star-left"><span class="yc-gh-star-icon" aria-hidden="true">★</span><span>Star</span></span><span class="yc-gh-star-count" data-gh-count>...</span></a>
-</div>
-
-**Yukang Chen**, Shengju Qian, Haotian Tang, Xin Lai, Zhijian Liu, Song Han, Jiaya Jia
-
-- **Efficient Fine-tuning** - 100k context on a single 8x A100, **1.8x** speed up. 
-- **Easy Implementation** - Shifted sparse attention, compatible with Flash-Attn.
-- **LongAlpaca** - The first open-source long instruction-following dataset.
-
-</div>
-</div>
-</div>
-
-<h2 id="invited-talks-and-reports" class="yc-nv-section-title">💬 Invited Talks and Reports</h2>
-
-<ul class="yc-nv-timeline-list">
-  <li><span class="yc-nv-date">2026.07</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://icml2026-f2s-workshop.github.io">ICML 2026 F2S Workshop</a></strong>.</li>
-  <li><span class="yc-nv-date">2026.07</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://selva-workshop.github.io">ACL 2026 SELVA Workshop</a></strong>.</li>
-  <li><span class="yc-nv-date">2026.05</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/WeianMao/triattention">TriAttention</a></strong> was reported by <strong>新智元</strong> (see <strong><a href="https://mp.weixin.qq.com/s/iUQyNUnphYiJAacVKwViAg">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2025.10</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="https://higen-2025.github.io">ICCV 2025 HiGen Workshop</a></strong>.</li>
-  <li><span class="yc-nv-date">2025.10</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/NVlabs/LongLive">LongLive</a></strong> was reported by <strong>新智元</strong> (see <strong><a href="https://mp.weixin.qq.com/s/318DMk2thfpoSFT1oOzBXg">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2025.07</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/NVlabs/Long-RL">Long-RL</a></strong> was reported by <strong>机器之心</strong> (see <strong><a href="https://www.jiqizhixin.com/articles/2025-07-14-2">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2023.10</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/dvlab-research/LongLoRA">LongLoRA</a></strong> was reported by <strong>新智元</strong> (see <strong><a href="https://mp.weixin.qq.com/s/8QoKHgwjxv7fG_CCqouU8w">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2023.08</span><span class="yc-nv-news-label">Report</span> <strong><a href="https://github.com/dvlab-research/LISA">LISA</a></strong> was reported by <strong>量子位</strong> (see <strong><a href="https://mp.weixin.qq.com/s/ia7_55hfI-cs2wWalmk8yA">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2023.06</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong><a href="http://www.scan-net.org/cvpr2023workshop/">CVPR 2023 ScanNet Workshop</a></strong>.</li>
-  <li><span class="yc-nv-date">2023.06</span><span class="yc-nv-news-label">Talk</span> Invited Talk at <strong>VALSE 2023 Perception Workshop</strong> for <strong><a href="https://github.com/dvlab-research/VoxelNeXt">VoxelNeXt</a></strong>.</li>
-  <li><span class="yc-nv-date">2023.04</span><span class="yc-nv-news-label">Talk</span> Invited Talk and report by <strong>将门创投</strong> for <strong><a href="https://github.com/dvlab-research/VoxelNeXt">VoxelNeXt</a></strong> (see <strong><a href="https://mp.weixin.qq.com/s/ijj9Zy81_645mqCaRbRFAg">link</a></strong>).</li>
-  <li><span class="yc-nv-date">2022.06</span><span class="yc-nv-news-label">Talk</span> Invited Talk by <strong>深蓝学院</strong> for <strong><a href="https://github.com/dvlab-research/FocalsConv">Focal Sparse Conv</a></strong>.</li>
-</ul>
-
-<h2 id="academic-services" class="yc-nv-section-title">📋 Academic Services</h2>
-
-<div class="yc-nv-service-grid">
-  <div class="yc-nv-service-card"><strong>Area Chair</strong><span>AAAI 2026</span></div>
-  <div class="yc-nv-service-card"><strong>Journal Reviewer</strong><span>T-PAMI and T-TIP</span></div>
-  <div class="yc-nv-service-card"><strong>Conference Reviewer</strong><span>NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, and AAAI</span></div>
-</div>
-
-
-<h2 id="honors-and-awards" class="yc-nv-section-title">🎖 Honors and Awards</h2>
-
-<div class="yc-nv-awards">
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2025</span>World's Top 2% Scientists.</div>
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2023</span>Final-list candidate of ByteDance Scholarship.</div>
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2022</span>1st on nuScenes LiDAR 3D Object Detection leaderboard.</div>
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2022</span>1st on nuScenes LiDAR Multi-Object Tracking leaderboard.</div>
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2023</span>Winner of ScanNet Indoor Scene Understanding (CVPR 2023 ScanNet Workshop).</div>
-  <div class="yc-nv-award"><span class="yc-nv-award-year">2019</span>Winner of COCO Detection Challenge (ICCV 2019 COCO Workshop).</div>
 </div>
 
 <script>
+/* Live GitHub star counts: each [data-gh-stars="owner/repo"] starts with the figure written in the page and is
+   replaced by the current one from the GitHub API. Counts are kept for six hours in the browser. */
 (function () {
-  var badges = Array.prototype.slice.call(document.querySelectorAll('.yc-gh-star-badge[data-gh-repo]'));
-  if (!badges.length) return;
-
-  function formatStars(n) {
-    n = Number(n);
-    if (!isFinite(n)) return '—';
-    if (n >= 1000000) return (n / 1000000).toFixed(n < 10000000 ? 1 : 0).replace(/\.0$/, '') + 'm';
-    if (n >= 1000) return (n / 1000).toFixed(n < 10000 ? 1 : 0).replace(/\.0$/, '') + 'k';
-    return String(n);
+  var els = [].slice.call(document.querySelectorAll('[data-gh-stars]'));
+  if (!els.length || !window.fetch) return;
+  function fmt(n) { return n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(n); }
+  function show(repo, n) {
+    els.forEach(function (el) { if (el.getAttribute('data-gh-stars') === repo) el.textContent = fmt(n); });
   }
-
-  function setCount(repo, count) {
-    badges.forEach(function (badge) {
-      if (badge.getAttribute('data-gh-repo') !== repo) return;
-      var el = badge.querySelector('[data-gh-count]');
-      if (el) el.textContent = formatStars(count);
-    });
-  }
-
-  function setUnavailable(repo) {
-    badges.forEach(function (badge) {
-      if (badge.getAttribute('data-gh-repo') !== repo) return;
-      var el = badge.querySelector('[data-gh-count]');
-      if (el && el.textContent === '...') el.textContent = '—';
-    });
-  }
-
-  var cacheKey = 'yc-github-star-counts-v1';
-  var maxAgeMs = 6 * 60 * 60 * 1000;
-  var now = Date.now();
-  var cache = {};
-
-  try {
-    cache = JSON.parse(window.localStorage.getItem(cacheKey) || '{}') || {};
-  } catch (e) {
-    cache = {};
-  }
-
-  var repos = {};
-  badges.forEach(function (badge) {
-    var repo = badge.getAttribute('data-gh-repo');
-    if (!repo) return;
-    repos[repo] = true;
-    if (cache[repo] && cache[repo].count != null && now - cache[repo].time < maxAgeMs) {
-      setCount(repo, cache[repo].count);
-    }
-  });
-
+  var key = 'yc-gh-stars-v2', ttl = 6 * 60 * 60 * 1000, now = Date.now(), cache;
+  try { cache = JSON.parse(window.localStorage.getItem(key) || 'null') || Object.create(null); } catch (e) { cache = Object.create(null); }
+  var repos = Object.create(null);
+  els.forEach(function (el) { repos[el.getAttribute('data-gh-stars')] = true; });
   Object.keys(repos).forEach(function (repo) {
-    if (cache[repo] && cache[repo].count != null && now - cache[repo].time < maxAgeMs) return;
-    if (!window.fetch) {
-      setUnavailable(repo);
-      return;
-    }
-
-    fetch('https://api.github.com/repos/' + repo, {
-      headers: { 'Accept': 'application/vnd.github+json' }
-    })
-      .then(function (response) {
-        if (!response.ok) throw new Error('GitHub API ' + response.status);
-        return response.json();
+    var hit = cache[repo];
+    if (hit && now - hit.t < ttl) { show(repo, hit.n); return; }
+    fetch('https://api.github.com/repos/' + repo, { headers: { Accept: 'application/vnd.github+json' } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        if (typeof d.stargazers_count !== 'number') throw new Error('no count');
+        cache[repo] = { n: d.stargazers_count, t: Date.now() };
+        try { window.localStorage.setItem(key, JSON.stringify(cache)); } catch (e) {}
+        show(repo, d.stargazers_count);
       })
-      .then(function (data) {
-        if (typeof data.stargazers_count !== 'number') throw new Error('Missing stargazers_count');
-        cache[repo] = { count: data.stargazers_count, time: Date.now() };
-        try {
-          window.localStorage.setItem(cacheKey, JSON.stringify(cache));
-        } catch (e) {}
-        setCount(repo, data.stargazers_count);
-      })
-      .catch(function () {
-        setUnavailable(repo);
-      });
+      .catch(function () {});
   });
 })();
 </script>

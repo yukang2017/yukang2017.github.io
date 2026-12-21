@@ -1,19 +1,19 @@
 {
-    "name": "",
-    "short_name": "",
+    "name": "Yukang Chen",
+    "short_name": "Yukang Chen",
     "icons": [
        {
-          "src": "/android-chrome-192x192.png",
+          "src": "/images/android-chrome-192x192.png",
           "sizes": "192x192",
           "type": "image/png"
        },
        {
-        "src": "/android-chrome-512x512.png",
-        "sizes": "512x512",
-        "type": "image/png"
-        }
+          "src": "/images/android-chrome-512x512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+       }
     ],
-    "theme_color": "#FFFFFF",
-    "background_color": "#FFFFFF",
+    "theme_color": "#050607",
+    "background_color": "#050607",
     "display": "standalone"
- }
+}
