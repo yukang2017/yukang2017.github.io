@@ -115,7 +115,7 @@ redirect_from:
   <div class="yc-nv-card">
     <span class="yc-nv-tag">Start nano</span>
     <h3>nano-skill</h3>
-    <p style="text-wrap:balance;letter-spacing:-.012em">Helps agents write lean code for tasks like Code2Video (GLSL, Three.js, Blender, C++).</p>
+    <p style="text-wrap:balance;letter-spacing:-.012em">An always-on skill that keeps code lean from the first pass, for general software and for Code2Video (GLSL, Three.js, Blender, C++).</p>
   </div>
   <div class="yc-nv-card">
     <span class="yc-nv-tag">Stay nano</span>
