@@ -401,8 +401,14 @@ strong,b{color:var(--yc-ink);font-weight:600}
 }
 
 
-/* Only the native HTML anchors handle pointer events. Each one covers a
-   project's name, venue, metric and the whitespace between them. */
+/* Secondary links under Long-RL share one row on both layouts. */
+.yc-lf .yc-lf-divider{fill:none;stroke:#fff;stroke-opacity:.13;stroke-width:1}
+.yc-lf .yc-lf-related{font-size:13.5px;font-weight:550;font-variation-settings:"opsz" 40;fill:#ABB3C1}
+.yc-lf .yc-lf-related-venue{font-family:var(--yc-mono);font-size:10.5px;fill:#808999}
+.yc-lf.yc-lf-narrow .yc-lf-related{font-size:15px}
+.yc-lf.yc-lf-narrow .yc-lf-related-venue{font-size:12px}
+
+/* Each native HTML anchor covers the full project, including its venue. */
 .yc-lf-map{position:relative;isolation:isolate}
 .yc-lf-map svg,.yc-lf-map svg *{pointer-events:none}
 .page__content .yc-lf-map > a.yc-lf-project{
