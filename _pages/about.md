@@ -145,8 +145,8 @@ redirect_from:
     <dd>
       <ul class="yc-nv-flow">
         <li><strong>Long-WAM</strong><i aria-hidden="true">→</i><a href="https://github.com/huggingface/lerobot/tree/main/src/lerobot/policies/longwam">Hugging Face LeRobot</a></li>
-        <li><strong>LongLive-Plug</strong><i aria-hidden="true">→</i><a href="https://github.com/NVlabs/LongLive/issues/105">ComfyUI</a></li>
         <li><strong>TriAttention</strong><i aria-hidden="true">→</i><a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/examples/kv_cache_compression/triattention.md">TensorRT-LLM</a></li>
+        <li><strong>LongLive-Plug</strong><i aria-hidden="true">→</i><a href="https://github.com/NVlabs/LongLive/issues/105">ComfyUI</a></li>
         <li><strong>LongLive 2.0 (Model)</strong><i aria-hidden="true">→</i><a href="https://docs.sglang.io/cookbook/diffusion/intro#video">SGLang-Diffusion</a></li>
         <li><strong>LongLive 2.0 (NVFP4 kernels)</strong><i aria-hidden="true">→</i><a href="https://github.com/nvidia-cosmos/cosmos-dependencies/pull/59">Cosmos</a></li>
       </ul>
